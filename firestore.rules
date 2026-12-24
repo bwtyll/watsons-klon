@@ -1,0 +1,65 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+    function isUser(userId) {
+      return signedIn() && request.auth.uid == userId;
+    }
+    function ownsExisting() {
+      return signedIn() && resource.data.userId == request.auth.uid;
+    }
+    function ownsIncoming() {
+      return signedIn() && request.resource.data.userId == request.auth.uid;
+    }
+
+    // Kullanıcı puanını ve üyelik seviyesini kendisi değiştiremez.
+    match /users/{userId} {
+      allow read: if isUser(userId);
+      allow create: if isUser(userId)
+        && request.resource.data.points == 0
+        && request.resource.data.memberTier == 'Watsons Club';
+      allow update: if isUser(userId)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['fullName', 'phone']);
+    }
+
+    match /carts/{userId} {
+      allow read, write: if isUser(userId);
+    }
+
+    match /favorites/{userId} {
+      allow read, write: if isUser(userId);
+    }
+
+    match /addresses/{addressId} {
+      allow read, delete: if ownsExisting();
+      allow create: if ownsIncoming();
+      allow update: if ownsExisting() && ownsIncoming();
+    }
+
+    // Sipariş oluşturulduktan sonra istemciden değiştirilemez veya silinemez.
+    match /orders/{orderId} {
+      allow get: if signedIn() && (resource == null || resource.data.userId == request.auth.uid);
+      allow list: if ownsExisting();
+      allow create: if ownsIncoming()
+        && request.resource.data.status == 'Hazırlanıyor'
+        && request.resource.data.items.size() > 0
+        && request.resource.data.total >= 0;
+    }
+
+    // Yorumlar herkese açıktır; her kullanıcı ürün başına bir yorum yazar ve yalnız kendininkini siler.
+    match /reviews/{reviewId} {
+      allow read: if true;
+      allow create: if ownsIncoming()
+        && reviewId == request.auth.uid + '_' + request.resource.data.productId
+        && request.resource.data.rating is int
+        && request.resource.data.rating >= 1
+        && request.resource.data.rating <= 5
+        && request.resource.data.comment is string
+        && request.resource.data.comment.size() <= 1000;
+      allow delete: if ownsExisting();
+    }
+  }
+}

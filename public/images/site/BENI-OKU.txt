@@ -1,0 +1,2 @@
+Kaydettiğiniz görselleri bu klasöre koyun. Dosya adları GORSEL-LISTESI.md içindedir.
+Uzantı .jpg, .jpeg, .png veya .webp olabilir. Konmayan görselin yerinde projenin kendi görseli görünür.

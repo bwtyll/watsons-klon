@@ -1,0 +1,38 @@
+{
+  "name": "watsons",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt dev",
+    "api": "node server-api/server.mjs",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "typecheck": "nuxt typecheck",
+    "test": "vitest run",
+    "postinstall": "nuxt prepare",
+    "test:firebase": "npx -y firebase-tools@14 emulators:exec --project demo-watsons --only auth,firestore \"vitest run tests/emulator\"",
+    "seed:firebase": "node --env-file=.env scripts/seed-firebase.mjs"
+  },
+  "dependencies": {
+    "@pinia/nuxt": "^0.5.5",
+    "cors": "^2.8.6",
+    "express": "^4.22.3",
+    "firebase": "^11.0.0",
+    "nuxt": "^3.15.0",
+    "pinia": "^2.3.0",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@nuxtjs/tailwindcss": "^6.14.0",
+    "@vue/test-utils": "^2.6.0",
+    "happy-dom": "^21.0.4",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^6.0.3",
+    "vitest": "^3.2.7",
+    "vue-tsc": "^3.4.4"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "vue-demi@0.14.10": true
+  }
+}

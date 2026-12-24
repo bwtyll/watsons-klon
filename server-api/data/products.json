@@ -1,0 +1,4103 @@
+[
+ {
+  "id": "prd-1",
+  "slug": "luma-kadife-mat-ruj-04-gul-3-5-g",
+  "title": "Luma Kadife Mat Ruj 04 Gül 3,5 g",
+  "brandSlug": "luma",
+  "brand": "Luma",
+  "brandName": "Luma",
+  "categorySlug": "makyaj",
+  "categoryName": "Makyaj",
+  "type": "Ruj",
+  "description": "Luma Kadife Mat Ruj 04 Gül 3,5 g. Cildinize uygun tonu günlük makyajınıza kolayca ekleyin.",
+  "price": 328.9,
+  "rating": 3.8,
+  "reviewCount": 15,
+  "image": "/images/photos/makyaj-1.webp",
+  "images": [
+   "/images/photos/makyaj-1.webp",
+   "/images/products/1.webp",
+   "/images/products/1-2.webp",
+   "/images/photos/makyaj-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Tüm Ciltler",
+  "variants": [
+   {
+    "id": "v-1-1",
+    "label": "04 Gül",
+    "hex": "#b8324a",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-1-2",
+    "label": "07 Mercan",
+    "hex": "#e0614f",
+    "priceDelta": 0,
+    "stock": 9
+   },
+   {
+    "id": "v-1-3",
+    "label": "11 Bordo",
+    "hex": "#7d1230",
+    "priceDelta": 0,
+    "stock": 6
+   }
+  ]
+ },
+ {
+  "id": "prd-2",
+  "slug": "garnier-micellar-kusursuz-temizleme-suyu-400-ml",
+  "title": "Garnier Micellar Kusursuz Temizleme Suyu 400 ml",
+  "brandSlug": "garnier",
+  "brand": "Garnier",
+  "brandName": "Garnier",
+  "categorySlug": "cilt-bakim",
+  "categoryName": "Cilt Bakım",
+  "type": "Temizleyici",
+  "description": "Garnier Micellar Kusursuz Temizleme Suyu 400 ml. Temizlenmiş cilde uygulayın, sabah ve akşam kullanabilirsiniz.",
+  "price": 248.9,
+  "oldPrice": 329.9,
+  "rating": 4.5,
+  "reviewCount": 52,
+  "image": "/images/products/2.webp",
+  "images": [
+   "/images/products/2.webp",
+   "/images/products/2-2.webp",
+   "/images/photos/cilt-bakim-1.webp",
+   "/images/photos/cilt-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Karma",
+  "variants": [
+   {
+    "id": "v-2-1",
+    "label": "400 ml",
+    "hex": "#f7c6d0",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-2-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#e85a7f",
+    "priceDelta": 199,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-3",
+  "slug": "daily-lab-onarici-keratin-sampuan-400-ml",
+  "title": "Daily Lab Onarıcı Keratin Şampuan 400 ml",
+  "brandSlug": "watsons-lab",
+  "brand": "Daily Lab",
+  "brandName": "Daily Lab",
+  "categorySlug": "sac-bakim",
+  "categoryName": "Saç Bakım",
+  "type": "Şampuan",
+  "description": "Daily Lab Onarıcı Keratin Şampuan 400 ml. Saç tipinize göre düzenli bakım rutininize ekleyin.",
+  "price": 188.9,
+  "rating": 4.0,
+  "reviewCount": 89,
+  "image": "/images/photos/sac-bakim-1.webp",
+  "images": [
+   "/images/photos/sac-bakim-1.webp",
+   "/images/products/3.webp",
+   "/images/products/3-2.webp",
+   "/images/photos/sac-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Yağlı",
+  "variants": [
+   {
+    "id": "v-3-1",
+    "label": "400 ml",
+    "hex": "#2f8f9e",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-3-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 151,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-4",
+  "slug": "seoul-glow-centella-yatistirici-krem-50-ml",
+  "title": "Seoul Glow Centella Yatıştırıcı Krem 50 ml",
+  "brandSlug": "banila-co",
+  "brand": "Seoul Glow",
+  "brandName": "Seoul Glow",
+  "categorySlug": "k-beauty",
+  "categoryName": "K-Beauty",
+  "type": "Nemlendirici",
+  "description": "Seoul Glow Centella Yatıştırıcı Krem 50 ml. Kore usulü çok adımlı bakım rutinine uygundur.",
+  "price": 898.9,
+  "oldPrice": 1499.9,
+  "rating": 4.7,
+  "reviewCount": 126,
+  "image": "/images/products/4.webp",
+  "images": [
+   "/images/products/4.webp",
+   "/images/products/4-2.webp",
+   "/images/photos/k-beauty-1.webp",
+   "/images/photos/k-beauty-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Kuru",
+  "variants": [
+   {
+    "id": "v-4-1",
+    "label": "50 ml",
+    "hex": "#dff0e2",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-4-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#6aa57a",
+    "priceDelta": 719,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-5",
+  "slug": "vaseline-onarici-el-kremi-kakao-75-ml",
+  "title": "Vaseline Onarıcı El Kremi Kakao 75 ml",
+  "brandSlug": "vaseline",
+  "brand": "Vaseline",
+  "brandName": "Vaseline",
+  "categorySlug": "kisisel-bakim",
+  "categoryName": "Kişisel Bakım",
+  "type": "El Kremi",
+  "description": "Vaseline Onarıcı El Kremi Kakao 75 ml. Tüm ailenin günlük bakımında kullanabileceği pratik bir ürün.",
+  "price": 128.9,
+  "oldPrice": 149.9,
+  "rating": 4.2,
+  "reviewCount": 163,
+  "image": "/images/photos/kisisel-bakim-2.webp",
+  "images": [
+   "/images/photos/kisisel-bakim-2.webp",
+   "/images/products/5.webp",
+   "/images/products/5-2.webp",
+   "/images/photos/kisisel-bakim-1.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Hassas",
+  "variants": [
+   {
+    "id": "v-5-1",
+    "label": "75 ml",
+    "hex": "#8a5a3c",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-5-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#f3e3d2",
+    "priceDelta": 103,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-6",
+  "slug": "barber-club-nemlendirici-tiras-jeli-200-ml",
+  "title": "Barber Club Nemlendirici Tıraş Jeli 200 ml",
+  "brandSlug": "barber-club",
+  "brand": "Barber Club",
+  "brandName": "Barber Club",
+  "categorySlug": "erkek-bakim",
+  "categoryName": "Erkek Bakım",
+  "type": "Tıraş",
+  "description": "Barber Club Nemlendirici Tıraş Jeli 200 ml. Tıraş, sakal ve yüz bakımı rutininizi tamamlar.",
+  "price": 198.9,
+  "oldPrice": 249.9,
+  "rating": 4.9,
+  "reviewCount": 200,
+  "image": "/images/photos/erkek-bakim-1.webp",
+  "images": [
+   "/images/photos/erkek-bakim-1.webp",
+   "/images/products/6.webp",
+   "/images/products/6-2.webp",
+   "/images/photos/erkek-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Tüm Ciltler",
+  "variants": [
+   {
+    "id": "v-6-1",
+    "label": "200 ml",
+    "hex": "#1f2a37",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-6-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#d2a24c",
+    "priceDelta": 159,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-7",
+  "slug": "noir-co-gece-yasemini-edp-50-ml",
+  "title": "Noir & Co Gece Yasemini EDP 50 ml",
+  "brandSlug": "noir-co",
+  "brand": "Noir & Co",
+  "brandName": "Noir & Co",
+  "categorySlug": "parfum",
+  "categoryName": "Parfüm",
+  "type": "Kadın Parfüm",
+  "description": "Noir & Co Gece Yasemini EDP 50 ml. Nabız noktalarına sıkın, gün boyu kalıcı bir iz bırakır.",
+  "price": 1298.9,
+  "rating": 4.4,
+  "reviewCount": 237,
+  "image": "/images/photos/parfum-1.webp",
+  "images": [
+   "/images/photos/parfum-1.webp",
+   "/images/products/7.webp",
+   "/images/products/7-2.webp",
+   "/images/photos/parfum-2.webp"
+  ],
+  "badge": "Yeni",
+  "campaignId": "cmp-1",
+  "skinType": "Karma",
+  "variants": [
+   {
+    "id": "v-7-1",
+    "label": "50 ml",
+    "hex": "#c58fd0",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-7-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#1d1d1f",
+    "priceDelta": 1039,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-8",
+  "slug": "luma-fondoten-fircasi",
+  "title": "Luma Fondöten Fırçası",
+  "brandSlug": "luma",
+  "brand": "Luma",
+  "brandName": "Luma",
+  "categorySlug": "aksesuar",
+  "categoryName": "Aksesuar",
+  "type": "Makyaj Fırçası",
+  "description": "Luma Fondöten Fırçası. Bakım ve makyaj rutininizi kolaylaştırır, temizlemesi pratiktir.",
+  "price": 218.9,
+  "oldPrice": 309.9,
+  "rating": 3.9,
+  "reviewCount": 34,
+  "image": "/images/products/8.webp",
+  "images": [
+   "/images/products/8.webp",
+   "/images/products/8-2.webp",
+   "/images/photos/aksesuar-1.webp",
+   "/images/photos/aksesuar-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Yağlı",
+  "variants": [
+   {
+    "id": "v-8-1",
+    "label": "1 adet",
+    "hex": "#e8a1b4",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-8-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#c9a15a",
+    "priceDelta": 175,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-9",
+  "slug": "evora-vanilya-amber-kokulu-mum-200-g",
+  "title": "Evora Vanilya & Amber Kokulu Mum 200 g",
+  "brandSlug": "evora",
+  "brand": "Evora",
+  "brandName": "Evora",
+  "categorySlug": "ev-yasam",
+  "categoryName": "Ev ve Yaşam",
+  "type": "Mum",
+  "description": "Evora Vanilya & Amber Kokulu Mum 200 g. Evinize ferah ve sıcak bir hava katar.",
+  "price": 298.9,
+  "rating": 4.6,
+  "reviewCount": 71,
+  "image": "/images/photos/ev-yasam-1.webp",
+  "images": [
+   "/images/photos/ev-yasam-1.webp",
+   "/images/products/9.webp",
+   "/images/products/9-2.webp",
+   "/images/photos/ev-yasam-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Kuru",
+  "variants": [
+   {
+    "id": "v-9-1",
+    "label": "200 g",
+    "hex": "#f3e4c9",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-9-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#c9a15a",
+    "priceDelta": 239,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-10",
+  "slug": "vitalis-c-vitamini-1000-mg-60-tablet",
+  "title": "Vitalis C Vitamini 1000 mg 60 tablet",
+  "brandSlug": "vitalis",
+  "brand": "Vitalis",
+  "brandName": "Vitalis",
+  "categorySlug": "saglikli-yasam",
+  "categoryName": "Sağlıklı Yaşam",
+  "type": "Vitamin",
+  "description": "Vitalis C Vitamini 1000 mg 60 tablet. Dengeli beslenmenize destek olur, önerilen günlük miktarı aşmayın.",
+  "price": 278.9,
+  "oldPrice": 369.9,
+  "rating": 4.1,
+  "reviewCount": 108,
+  "image": "/images/photos/saglikli-yasam-2.webp",
+  "images": [
+   "/images/photos/saglikli-yasam-2.webp",
+   "/images/products/10.webp",
+   "/images/products/10-2.webp",
+   "/images/photos/saglikli-yasam-1.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Hassas",
+  "variants": [
+   {
+    "id": "v-10-1",
+    "label": "60 tablet",
+    "hex": "#f28c1e",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-10-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 223,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-11",
+  "slug": "luma-hacim-veren-maskara-siyah-10-ml",
+  "title": "Luma Hacim Veren Maskara Siyah 10 ml",
+  "brandSlug": "luma",
+  "brand": "Luma",
+  "brandName": "Luma",
+  "categorySlug": "makyaj",
+  "categoryName": "Makyaj",
+  "type": "Maskara",
+  "description": "Luma Hacim Veren Maskara Siyah 10 ml. Cildinize uygun tonu günlük makyajınıza kolayca ekleyin.",
+  "price": 448.9,
+  "oldPrice": 538.9,
+  "rating": 4.8,
+  "reviewCount": 145,
+  "image": "/images/products/11.webp",
+  "images": [
+   "/images/products/11.webp",
+   "/images/products/11-2.webp",
+   "/images/photos/makyaj-1.webp",
+   "/images/photos/makyaj-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Tüm Ciltler",
+  "variants": [
+   {
+    "id": "v-11-1",
+    "label": "10 ml",
+    "hex": "#e0457b",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-11-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#e0457b",
+    "priceDelta": 359,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-12",
+  "slug": "bioderma-hassas-cilt-arindirici-jel-500-ml",
+  "title": "Bioderma Hassas Cilt Arındırıcı Jel 500 ml",
+  "brandSlug": "bioderma",
+  "brand": "Bioderma",
+  "brandName": "Bioderma",
+  "categorySlug": "cilt-bakim",
+  "categoryName": "Cilt Bakım",
+  "type": "Temizleyici",
+  "description": "Bioderma Hassas Cilt Arındırıcı Jel 500 ml. Temizlenmiş cilde uygulayın, sabah ve akşam kullanabilirsiniz.",
+  "price": 688.9,
+  "oldPrice": 1149.9,
+  "rating": 4.3,
+  "reviewCount": 182,
+  "image": "/images/products/12.webp",
+  "images": [
+   "/images/products/12.webp",
+   "/images/products/12-2.webp",
+   "/images/photos/cilt-bakim-1.webp",
+   "/images/photos/cilt-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Karma",
+  "variants": [
+   {
+    "id": "v-12-1",
+    "label": "500 ml",
+    "hex": "#cfe8f5",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-12-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#1f6fae",
+    "priceDelta": 551,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-13",
+  "slug": "garnier-argan-yagli-sac-kremi-400-ml",
+  "title": "Garnier Argan Yağlı Saç Kremi 400 ml",
+  "brandSlug": "garnier",
+  "brand": "Garnier",
+  "brandName": "Garnier",
+  "categorySlug": "sac-bakim",
+  "categoryName": "Saç Bakım",
+  "type": "Saç Kremi",
+  "description": "Garnier Argan Yağlı Saç Kremi 400 ml. Saç tipinize göre düzenli bakım rutininize ekleyin.",
+  "price": 218.9,
+  "oldPrice": 262.9,
+  "rating": 3.8,
+  "reviewCount": 219,
+  "image": "/images/products/13.webp",
+  "images": [
+   "/images/products/13.webp",
+   "/images/products/13-2.webp",
+   "/images/photos/sac-bakim-1.webp",
+   "/images/photos/sac-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Yağlı",
+  "variants": [
+   {
+    "id": "v-13-1",
+    "label": "400 ml",
+    "hex": "#d99a3b",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-13-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#6b3f12",
+    "priceDelta": 175,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-14",
+  "slug": "seoul-glow-salyangoz-ozlu-onarici-ampul-50-ml",
+  "title": "Seoul Glow Salyangoz Özlü Onarıcı Ampul 50 ml",
+  "brandSlug": "banila-co",
+  "brand": "Seoul Glow",
+  "brandName": "Seoul Glow",
+  "categorySlug": "k-beauty",
+  "categoryName": "K-Beauty",
+  "type": "Serum",
+  "description": "Seoul Glow Salyangoz Özlü Onarıcı Ampul 50 ml. Kore usulü çok adımlı bakım rutinine uygundur.",
+  "price": 948.9,
+  "oldPrice": 1189.9,
+  "rating": 4.5,
+  "reviewCount": 16,
+  "image": "/images/products/14.webp",
+  "images": [
+   "/images/products/14.webp",
+   "/images/products/14-2.webp",
+   "/images/photos/k-beauty-1.webp",
+   "/images/photos/k-beauty-2.webp"
+  ],
+  "badge": "Yeni",
+  "campaignId": "cmp-2",
+  "skinType": "Kuru",
+  "variants": [
+   {
+    "id": "v-14-1",
+    "label": "50 ml",
+    "hex": "#e9dcc8",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-14-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#b59a6d",
+    "priceDelta": 759,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-15",
+  "slug": "vaseline-yogun-nem-vucut-losyonu-400-ml",
+  "title": "Vaseline Yoğun Nem Vücut Losyonu 400 ml",
+  "brandSlug": "vaseline",
+  "brand": "Vaseline",
+  "brandName": "Vaseline",
+  "categorySlug": "kisisel-bakim",
+  "categoryName": "Kişisel Bakım",
+  "type": "Vücut Losyonu",
+  "description": "Vaseline Yoğun Nem Vücut Losyonu 400 ml. Tüm ailenin günlük bakımında kullanabileceği pratik bir ürün.",
+  "price": 248.9,
+  "oldPrice": 329.9,
+  "rating": 4.0,
+  "reviewCount": 53,
+  "image": "/images/products/15.webp",
+  "images": [
+   "/images/products/15.webp",
+   "/images/products/15-2.webp",
+   "/images/photos/kisisel-bakim-1.webp",
+   "/images/photos/kisisel-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Hassas",
+  "variants": [
+   {
+    "id": "v-15-1",
+    "label": "400 ml",
+    "hex": "#f6f2e8",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-15-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#2b5fa8",
+    "priceDelta": 199,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-16",
+  "slug": "barber-club-tiras-sonrasi-balsam-100-ml",
+  "title": "Barber Club Tıraş Sonrası Balsam 100 ml",
+  "brandSlug": "barber-club",
+  "brand": "Barber Club",
+  "brandName": "Barber Club",
+  "categorySlug": "erkek-bakim",
+  "categoryName": "Erkek Bakım",
+  "type": "Tıraş",
+  "description": "Barber Club Tıraş Sonrası Balsam 100 ml. Tıraş, sakal ve yüz bakımı rutininizi tamamlar.",
+  "price": 228.9,
+  "oldPrice": 329.9,
+  "rating": 4.7,
+  "reviewCount": 90,
+  "image": "/images/photos/erkek-bakim-2.webp",
+  "images": [
+   "/images/photos/erkek-bakim-2.webp",
+   "/images/products/16.webp",
+   "/images/products/16-2.webp",
+   "/images/photos/erkek-bakim-1.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Tüm Ciltler",
+  "variants": [
+   {
+    "id": "v-16-1",
+    "label": "100 ml",
+    "hex": "#26323f",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-16-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#d2a24c",
+    "priceDelta": 183,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-17",
+  "slug": "noir-co-amber-oud-edp-100-ml",
+  "title": "Noir & Co Amber & Oud EDP 100 ml",
+  "brandSlug": "noir-co",
+  "brand": "Noir & Co",
+  "brandName": "Noir & Co",
+  "categorySlug": "parfum",
+  "categoryName": "Parfüm",
+  "type": "Erkek Parfüm",
+  "description": "Noir & Co Amber & Oud EDP 100 ml. Nabız noktalarına sıkın, gün boyu kalıcı bir iz bırakır.",
+  "price": 1898.9,
+  "oldPrice": 2278.9,
+  "rating": 4.2,
+  "reviewCount": 127,
+  "image": "/images/products/17.webp",
+  "images": [
+   "/images/products/17.webp",
+   "/images/products/17-2.webp",
+   "/images/photos/parfum-1.webp",
+   "/images/photos/parfum-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Karma",
+  "variants": [
+   {
+    "id": "v-17-1",
+    "label": "100 ml",
+    "hex": "#d08a2e",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-17-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#1d1d1f",
+    "priceDelta": 1519,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-18",
+  "slug": "luma-allik-fircasi",
+  "title": "Luma Allık Fırçası",
+  "brandSlug": "luma",
+  "brand": "Luma",
+  "brandName": "Luma",
+  "categorySlug": "aksesuar",
+  "categoryName": "Aksesuar",
+  "type": "Makyaj Fırçası",
+  "description": "Luma Allık Fırçası. Bakım ve makyaj rutininizi kolaylaştırır, temizlemesi pratiktir.",
+  "price": 248.9,
+  "oldPrice": 289.9,
+  "rating": 4.9,
+  "reviewCount": 164,
+  "image": "/images/photos/aksesuar-1.webp",
+  "images": [
+   "/images/photos/aksesuar-1.webp",
+   "/images/products/18.webp",
+   "/images/products/18-2.webp",
+   "/images/photos/aksesuar-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Yağlı",
+  "variants": [
+   {
+    "id": "v-18-1",
+    "label": "1 adet",
+    "hex": "#2b2b2e",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-18-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#c98f7a",
+    "priceDelta": 199,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-19",
+  "slug": "evora-lavanta-kokulu-mum-200-g",
+  "title": "Evora Lavanta Kokulu Mum 200 g",
+  "brandSlug": "evora",
+  "brand": "Evora",
+  "brandName": "Evora",
+  "categorySlug": "ev-yasam",
+  "categoryName": "Ev ve Yaşam",
+  "type": "Mum",
+  "description": "Evora Lavanta Kokulu Mum 200 g. Evinize ferah ve sıcak bir hava katar.",
+  "price": 298.9,
+  "oldPrice": 358.9,
+  "rating": 4.4,
+  "reviewCount": 201,
+  "image": "/images/photos/ev-yasam-2.webp",
+  "images": [
+   "/images/photos/ev-yasam-2.webp",
+   "/images/products/19.webp",
+   "/images/products/19-2.webp",
+   "/images/photos/ev-yasam-1.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Kuru",
+  "variants": [
+   {
+    "id": "v-19-1",
+    "label": "200 g",
+    "hex": "#c9b8e6",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-19-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#c9a15a",
+    "priceDelta": 239,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-20",
+  "slug": "vitalis-multivitamin-kadin-60-tablet",
+  "title": "Vitalis Multivitamin Kadın 60 tablet",
+  "brandSlug": "vitalis",
+  "brand": "Vitalis",
+  "brandName": "Vitalis",
+  "categorySlug": "saglikli-yasam",
+  "categoryName": "Sağlıklı Yaşam",
+  "type": "Vitamin",
+  "description": "Vitalis Multivitamin Kadın 60 tablet. Dengeli beslenmenize destek olur, önerilen günlük miktarı aşmayın.",
+  "price": 348.9,
+  "oldPrice": 579.9,
+  "rating": 3.9,
+  "reviewCount": 238,
+  "image": "/images/products/20.webp",
+  "images": [
+   "/images/products/20.webp",
+   "/images/products/20-2.webp",
+   "/images/photos/saglikli-yasam-1.webp",
+   "/images/photos/saglikli-yasam-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Hassas",
+  "variants": [
+   {
+    "id": "v-20-1",
+    "label": "60 tablet",
+    "hex": "#d94f7f",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-20-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 279,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-21",
+  "slug": "nyx-lab-isiltili-likit-fondoten-120-30-ml",
+  "title": "NYX Lab Işıltılı Likit Fondöten 120 30 ml",
+  "brandSlug": "nyx-pro",
+  "brand": "NYX Lab",
+  "brandName": "NYX Lab",
+  "categorySlug": "makyaj",
+  "categoryName": "Makyaj",
+  "type": "Fondöten",
+  "description": "NYX Lab Işıltılı Likit Fondöten 120 30 ml. Cildinize uygun tonu günlük makyajınıza kolayca ekleyin.",
+  "price": 598.9,
+  "rating": 4.6,
+  "reviewCount": 35,
+  "image": "/images/products/21.webp",
+  "images": [
+   "/images/products/21.webp",
+   "/images/products/21-2.webp",
+   "/images/photos/makyaj-1.webp",
+   "/images/photos/makyaj-2.webp"
+  ],
+  "badge": "Yeni",
+  "campaignId": "cmp-1",
+  "skinType": "Tüm Ciltler",
+  "variants": [
+   {
+    "id": "v-21-1",
+    "label": "120 Açık",
+    "hex": "#ecc7a4",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-21-2",
+    "label": "210 Bej",
+    "hex": "#dcae86",
+    "priceDelta": 0,
+    "stock": 9
+   },
+   {
+    "id": "v-21-3",
+    "label": "310 Buğday",
+    "hex": "#c48e63",
+    "priceDelta": 0,
+    "stock": 6
+   }
+  ]
+ },
+ {
+  "id": "prd-22",
+  "slug": "dermacare-c-vitamini-aydinlatici-serum-30-ml",
+  "title": "DermaCare C Vitamini Aydınlatıcı Serum 30 ml",
+  "brandSlug": "mia-klinika",
+  "brand": "DermaCare",
+  "brandName": "DermaCare",
+  "categorySlug": "cilt-bakim",
+  "categoryName": "Cilt Bakım",
+  "type": "Serum",
+  "description": "DermaCare C Vitamini Aydınlatıcı Serum 30 ml. Temizlenmiş cilde uygulayın, sabah ve akşam kullanabilirsiniz.",
+  "price": 458.9,
+  "rating": 4.1,
+  "reviewCount": 72,
+  "image": "/images/photos/cilt-bakim-1.webp",
+  "images": [
+   "/images/photos/cilt-bakim-1.webp",
+   "/images/products/22.webp",
+   "/images/products/22-2.webp",
+   "/images/photos/cilt-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Karma",
+  "variants": [
+   {
+    "id": "v-22-1",
+    "label": "30 ml",
+    "hex": "#e88a1a",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-22-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#1d1d1f",
+    "priceDelta": 367,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-23",
+  "slug": "botanica-biberiyeli-dokulme-karsiti-sampuan-500-ml",
+  "title": "Botanica Biberiyeli Dökülme Karşıtı Şampuan 500 ml",
+  "brandSlug": "sinoz",
+  "brand": "Botanica",
+  "brandName": "Botanica",
+  "categorySlug": "sac-bakim",
+  "categoryName": "Saç Bakım",
+  "type": "Şampuan",
+  "description": "Botanica Biberiyeli Dökülme Karşıtı Şampuan 500 ml. Saç tipinize göre düzenli bakım rutininize ekleyin.",
+  "price": 328.9,
+  "rating": 4.8,
+  "reviewCount": 109,
+  "image": "/images/products/23.webp",
+  "images": [
+   "/images/products/23.webp",
+   "/images/products/23-2.webp",
+   "/images/photos/sac-bakim-1.webp",
+   "/images/photos/sac-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Yağlı",
+  "variants": [
+   {
+    "id": "v-23-1",
+    "label": "500 ml",
+    "hex": "#5d8a57",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-23-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#26402a",
+    "priceDelta": 263,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-24",
+  "slug": "seoul-glow-pirinc-ozlu-yuz-tonigi-150-ml",
+  "title": "Seoul Glow Pirinç Özlü Yüz Toniği 150 ml",
+  "brandSlug": "banila-co",
+  "brand": "Seoul Glow",
+  "brandName": "Seoul Glow",
+  "categorySlug": "k-beauty",
+  "categoryName": "K-Beauty",
+  "type": "Tonik",
+  "description": "Seoul Glow Pirinç Özlü Yüz Toniği 150 ml. Kore usulü çok adımlı bakım rutinine uygundur.",
+  "price": 798.9,
+  "rating": 4.3,
+  "reviewCount": 146,
+  "image": "/images/products/24.webp",
+  "images": [
+   "/images/products/24.webp",
+   "/images/products/24-2.webp",
+   "/images/photos/k-beauty-1.webp",
+   "/images/photos/k-beauty-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Kuru",
+  "variants": [
+   {
+    "id": "v-24-1",
+    "label": "150 ml",
+    "hex": "#fbf6ec",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-24-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#d9c6a2",
+    "priceDelta": 639,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-25",
+  "slug": "daily-lab-lavantali-dus-jeli-500-ml",
+  "title": "Daily Lab Lavantalı Duş Jeli 500 ml",
+  "brandSlug": "watsons-lab",
+  "brand": "Daily Lab",
+  "brandName": "Daily Lab",
+  "categorySlug": "kisisel-bakim",
+  "categoryName": "Kişisel Bakım",
+  "type": "Duş Jeli",
+  "description": "Daily Lab Lavantalı Duş Jeli 500 ml. Tüm ailenin günlük bakımında kullanabileceği pratik bir ürün.",
+  "price": 118.9,
+  "rating": 3.8,
+  "reviewCount": 183,
+  "image": "/images/products/25.webp",
+  "images": [
+   "/images/products/25.webp",
+   "/images/products/25-2.webp",
+   "/images/photos/kisisel-bakim-1.webp",
+   "/images/photos/kisisel-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Hassas",
+  "variants": [
+   {
+    "id": "v-25-1",
+    "label": "500 ml",
+    "hex": "#a78bd0",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-25-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 95,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-26",
+  "slug": "barber-club-sakal-bakim-yagi-sedir-30-ml",
+  "title": "Barber Club Sakal Bakım Yağı Sedir 30 ml",
+  "brandSlug": "barber-club",
+  "brand": "Barber Club",
+  "brandName": "Barber Club",
+  "categorySlug": "erkek-bakim",
+  "categoryName": "Erkek Bakım",
+  "type": "Sakal Bakımı",
+  "description": "Barber Club Sakal Bakım Yağı Sedir 30 ml. Tıraş, sakal ve yüz bakımı rutininizi tamamlar.",
+  "price": 278.9,
+  "rating": 4.5,
+  "reviewCount": 220,
+  "image": "/images/products/26.webp",
+  "images": [
+   "/images/products/26.webp",
+   "/images/products/26-2.webp",
+   "/images/photos/erkek-bakim-1.webp",
+   "/images/photos/erkek-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Tüm Ciltler",
+  "variants": [
+   {
+    "id": "v-26-1",
+    "label": "30 ml",
+    "hex": "#6b3f1d",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-26-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#17171a",
+    "priceDelta": 223,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-27",
+  "slug": "noir-co-beyaz-cay-edt-75-ml",
+  "title": "Noir & Co Beyaz Çay EDT 75 ml",
+  "brandSlug": "noir-co",
+  "brand": "Noir & Co",
+  "brandName": "Noir & Co",
+  "categorySlug": "parfum",
+  "categoryName": "Parfüm",
+  "type": "Kadın Parfüm",
+  "description": "Noir & Co Beyaz Çay EDT 75 ml. Nabız noktalarına sıkın, gün boyu kalıcı bir iz bırakır.",
+  "price": 998.9,
+  "rating": 4.0,
+  "reviewCount": 17,
+  "image": "/images/photos/parfum-2.webp",
+  "images": [
+   "/images/photos/parfum-2.webp",
+   "/images/products/27.webp",
+   "/images/products/27-2.webp",
+   "/images/photos/parfum-1.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Karma",
+  "variants": [
+   {
+    "id": "v-27-1",
+    "label": "75 ml",
+    "hex": "#dcead0",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-27-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#cdb57a",
+    "priceDelta": 799,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-28",
+  "slug": "luma-damla-makyaj-sungeri",
+  "title": "Luma Damla Makyaj Süngeri",
+  "brandSlug": "luma",
+  "brand": "Luma",
+  "brandName": "Luma",
+  "categorySlug": "aksesuar",
+  "categoryName": "Aksesuar",
+  "type": "Sünger",
+  "description": "Luma Damla Makyaj Süngeri. Bakım ve makyaj rutininizi kolaylaştırır, temizlemesi pratiktir.",
+  "price": 118.9,
+  "rating": 4.7,
+  "reviewCount": 54,
+  "image": "/images/products/28.webp",
+  "images": [
+   "/images/products/28.webp",
+   "/images/products/28-2.webp",
+   "/images/photos/aksesuar-1.webp",
+   "/images/photos/aksesuar-2.webp"
+  ],
+  "badge": "Yeni",
+  "campaignId": "cmp-1",
+  "skinType": "Yağlı",
+  "variants": [
+   {
+    "id": "v-28-1",
+    "label": "1 adet",
+    "hex": "#f2749a",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-28-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#f2749a",
+    "priceDelta": 95,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-29",
+  "slug": "evora-bambu-cubuklu-oda-kokusu-120-ml",
+  "title": "Evora Bambu Çubuklu Oda Kokusu 120 ml",
+  "brandSlug": "evora",
+  "brand": "Evora",
+  "brandName": "Evora",
+  "categorySlug": "ev-yasam",
+  "categoryName": "Ev ve Yaşam",
+  "type": "Oda Kokusu",
+  "description": "Evora Bambu Çubuklu Oda Kokusu 120 ml. Evinize ferah ve sıcak bir hava katar.",
+  "price": 388.9,
+  "rating": 4.2,
+  "reviewCount": 91,
+  "image": "/images/products/29.webp",
+  "images": [
+   "/images/products/29.webp",
+   "/images/products/29-2.webp",
+   "/images/photos/ev-yasam-1.webp",
+   "/images/photos/ev-yasam-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Kuru",
+  "variants": [
+   {
+    "id": "v-29-1",
+    "label": "120 ml",
+    "hex": "#e2d0ac",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-29-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#c9a15a",
+    "priceDelta": 311,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-30",
+  "slug": "vitalis-magnezyum-bisglisinat-90-kapsul",
+  "title": "Vitalis Magnezyum Bisglisinat 90 kapsül",
+  "brandSlug": "vitalis",
+  "brand": "Vitalis",
+  "brandName": "Vitalis",
+  "categorySlug": "saglikli-yasam",
+  "categoryName": "Sağlıklı Yaşam",
+  "type": "Mineral",
+  "description": "Vitalis Magnezyum Bisglisinat 90 kapsül. Dengeli beslenmenize destek olur, önerilen günlük miktarı aşmayın.",
+  "price": 398.9,
+  "rating": 4.9,
+  "reviewCount": 128,
+  "image": "/images/products/30.webp",
+  "images": [
+   "/images/products/30.webp",
+   "/images/products/30-2.webp",
+   "/images/photos/saglikli-yasam-1.webp",
+   "/images/photos/saglikli-yasam-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Hassas",
+  "variants": [
+   {
+    "id": "v-30-1",
+    "label": "90 kapsül",
+    "hex": "#3c6fb0",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-30-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 319,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-31",
+  "slug": "nyx-lab-12-li-nude-far-paleti-14-g",
+  "title": "NYX Lab 12'li Nude Far Paleti 14 g",
+  "brandSlug": "nyx-pro",
+  "brand": "NYX Lab",
+  "brandName": "NYX Lab",
+  "categorySlug": "makyaj",
+  "categoryName": "Makyaj",
+  "type": "Far",
+  "description": "NYX Lab 12'li Nude Far Paleti 14 g. Cildinize uygun tonu günlük makyajınıza kolayca ekleyin.",
+  "price": 748.9,
+  "rating": 4.4,
+  "reviewCount": 165,
+  "image": "/images/products/31.webp",
+  "images": [
+   "/images/products/31.webp",
+   "/images/products/31-2.webp",
+   "/images/photos/makyaj-1.webp",
+   "/images/photos/makyaj-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Tüm Ciltler",
+  "variants": [
+   {
+    "id": "v-31-1",
+    "label": "14 g",
+    "hex": "#2a2024",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-31-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#c98f7a",
+    "priceDelta": 599,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-32",
+  "slug": "dermacare-hyaluronik-asit-nem-serumu-30-ml",
+  "title": "DermaCare Hyaluronik Asit Nem Serumu 30 ml",
+  "brandSlug": "mia-klinika",
+  "brand": "DermaCare",
+  "brandName": "DermaCare",
+  "categorySlug": "cilt-bakim",
+  "categoryName": "Cilt Bakım",
+  "type": "Serum",
+  "description": "DermaCare Hyaluronik Asit Nem Serumu 30 ml. Temizlenmiş cilde uygulayın, sabah ve akşam kullanabilirsiniz.",
+  "price": 438.9,
+  "rating": 3.9,
+  "reviewCount": 202,
+  "image": "/images/products/32.webp",
+  "images": [
+   "/images/products/32.webp",
+   "/images/products/32-2.webp",
+   "/images/photos/cilt-bakim-1.webp",
+   "/images/photos/cilt-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Karma",
+  "variants": [
+   {
+    "id": "v-32-1",
+    "label": "30 ml",
+    "hex": "#3f86c9",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-32-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 351,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-33",
+  "slug": "daily-lab-kolajenli-sac-maskesi-300-ml",
+  "title": "Daily Lab Kolajenli Saç Maskesi 300 ml",
+  "brandSlug": "watsons-lab",
+  "brand": "Daily Lab",
+  "brandName": "Daily Lab",
+  "categorySlug": "sac-bakim",
+  "categoryName": "Saç Bakım",
+  "type": "Saç Maskesi",
+  "description": "Daily Lab Kolajenli Saç Maskesi 300 ml. Saç tipinize göre düzenli bakım rutininize ekleyin.",
+  "price": 258.9,
+  "rating": 4.6,
+  "reviewCount": 239,
+  "image": "/images/products/33.webp",
+  "images": [
+   "/images/products/33.webp",
+   "/images/products/33-2.webp",
+   "/images/photos/sac-bakim-1.webp",
+   "/images/photos/sac-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Yağlı",
+  "variants": [
+   {
+    "id": "v-33-1",
+    "label": "300 ml",
+    "hex": "#f3c4d2",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-33-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 207,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-34",
+  "slug": "seoul-glow-bal-ozlu-dudak-maskesi-20-g",
+  "title": "Seoul Glow Bal Özlü Dudak Maskesi 20 g",
+  "brandSlug": "banila-co",
+  "brand": "Seoul Glow",
+  "brandName": "Seoul Glow",
+  "categorySlug": "k-beauty",
+  "categoryName": "K-Beauty",
+  "type": "Dudak Bakımı",
+  "description": "Seoul Glow Bal Özlü Dudak Maskesi 20 g. Kore usulü çok adımlı bakım rutinine uygundur.",
+  "price": 548.9,
+  "rating": 4.1,
+  "reviewCount": 36,
+  "image": "/images/products/34.webp",
+  "images": [
+   "/images/products/34.webp",
+   "/images/products/34-2.webp",
+   "/images/photos/k-beauty-1.webp",
+   "/images/photos/k-beauty-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Kuru",
+  "variants": [
+   {
+    "id": "v-34-1",
+    "label": "20 g",
+    "hex": "#f5b93c",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-34-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 439,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-35",
+  "slug": "daily-lab-beyazlatici-dis-macunu-75-ml",
+  "title": "Daily Lab Beyazlatıcı Diş Macunu 75 ml",
+  "brandSlug": "watsons-lab",
+  "brand": "Daily Lab",
+  "brandName": "Daily Lab",
+  "categorySlug": "kisisel-bakim",
+  "categoryName": "Kişisel Bakım",
+  "type": "Ağız Bakımı",
+  "description": "Daily Lab Beyazlatıcı Diş Macunu 75 ml. Tüm ailenin günlük bakımında kullanabileceği pratik bir ürün.",
+  "price": 98.95,
+  "rating": 4.8,
+  "reviewCount": 73,
+  "image": "/images/products/35.webp",
+  "images": [
+   "/images/products/35.webp",
+   "/images/products/35-2.webp",
+   "/images/photos/kisisel-bakim-1.webp",
+   "/images/photos/kisisel-bakim-2.webp"
+  ],
+  "badge": "Yeni",
+  "campaignId": "cmp-2",
+  "skinType": "Hassas",
+  "variants": [
+   {
+    "id": "v-35-1",
+    "label": "75 ml",
+    "hex": "#ffffff",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-35-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#2f8f9e",
+    "priceDelta": 79,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-36",
+  "slug": "barber-club-mat-sac-sekillendirici-wax-100-ml",
+  "title": "Barber Club Mat Saç Şekillendirici Wax 100 ml",
+  "brandSlug": "barber-club",
+  "brand": "Barber Club",
+  "brandName": "Barber Club",
+  "categorySlug": "erkek-bakim",
+  "categoryName": "Erkek Bakım",
+  "type": "Şekillendirici",
+  "description": "Barber Club Mat Saç Şekillendirici Wax 100 ml. Tıraş, sakal ve yüz bakımı rutininizi tamamlar.",
+  "price": 188.9,
+  "rating": 4.3,
+  "reviewCount": 110,
+  "image": "/images/products/36.webp",
+  "images": [
+   "/images/products/36.webp",
+   "/images/products/36-2.webp",
+   "/images/photos/erkek-bakim-1.webp",
+   "/images/photos/erkek-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Tüm Ciltler",
+  "variants": [
+   {
+    "id": "v-36-1",
+    "label": "100 ml",
+    "hex": "#1f2a37",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-36-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#d2a24c",
+    "priceDelta": 151,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-37",
+  "slug": "noir-co-pembe-sakayik-edp-50-ml",
+  "title": "Noir & Co Pembe Şakayık EDP 50 ml",
+  "brandSlug": "noir-co",
+  "brand": "Noir & Co",
+  "brandName": "Noir & Co",
+  "categorySlug": "parfum",
+  "categoryName": "Parfüm",
+  "type": "Kadın Parfüm",
+  "description": "Noir & Co Pembe Şakayık EDP 50 ml. Nabız noktalarına sıkın, gün boyu kalıcı bir iz bırakır.",
+  "price": 1198.9,
+  "rating": 3.8,
+  "reviewCount": 147,
+  "image": "/images/products/37.webp",
+  "images": [
+   "/images/products/37.webp",
+   "/images/products/37-2.webp",
+   "/images/photos/parfum-1.webp",
+   "/images/photos/parfum-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Karma",
+  "variants": [
+   {
+    "id": "v-37-1",
+    "label": "50 ml",
+    "hex": "#f3a7bd",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-37-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#e8c98a",
+    "priceDelta": 959,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-38",
+  "slug": "luma-lateks-icermeyen-sunger-mor",
+  "title": "Luma Lateks İçermeyen Sünger Mor",
+  "brandSlug": "luma",
+  "brand": "Luma",
+  "brandName": "Luma",
+  "categorySlug": "aksesuar",
+  "categoryName": "Aksesuar",
+  "type": "Sünger",
+  "description": "Luma Lateks İçermeyen Sünger Mor. Bakım ve makyaj rutininizi kolaylaştırır, temizlemesi pratiktir.",
+  "price": 98.95,
+  "rating": 4.5,
+  "reviewCount": 184,
+  "image": "/images/products/38.webp",
+  "images": [
+   "/images/products/38.webp",
+   "/images/products/38-2.webp",
+   "/images/photos/aksesuar-1.webp",
+   "/images/photos/aksesuar-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Yağlı",
+  "variants": [
+   {
+    "id": "v-38-1",
+    "label": "1 adet",
+    "hex": "#8f79c9",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-38-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#8f79c9",
+    "priceDelta": 79,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-39",
+  "slug": "evora-okaliptus-cubuklu-oda-kokusu-120-ml",
+  "title": "Evora Okaliptüs Çubuklu Oda Kokusu 120 ml",
+  "brandSlug": "evora",
+  "brand": "Evora",
+  "brandName": "Evora",
+  "categorySlug": "ev-yasam",
+  "categoryName": "Ev ve Yaşam",
+  "type": "Oda Kokusu",
+  "description": "Evora Okaliptüs Çubuklu Oda Kokusu 120 ml. Evinize ferah ve sıcak bir hava katar.",
+  "price": 388.9,
+  "rating": 4.0,
+  "reviewCount": 221,
+  "image": "/images/products/39.webp",
+  "images": [
+   "/images/products/39.webp",
+   "/images/products/39-2.webp",
+   "/images/photos/ev-yasam-1.webp",
+   "/images/photos/ev-yasam-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Kuru",
+  "variants": [
+   {
+    "id": "v-39-1",
+    "label": "120 ml",
+    "hex": "#a9cdb4",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-39-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#3b3b3b",
+    "priceDelta": 311,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-40",
+  "slug": "vitalis-omega-3-balik-yagi-60-kapsul",
+  "title": "Vitalis Omega 3 Balık Yağı 60 kapsül",
+  "brandSlug": "vitalis",
+  "brand": "Vitalis",
+  "brandName": "Vitalis",
+  "categorySlug": "saglikli-yasam",
+  "categoryName": "Sağlıklı Yaşam",
+  "type": "Balık Yağı",
+  "description": "Vitalis Omega 3 Balık Yağı 60 kapsül. Dengeli beslenmenize destek olur, önerilen günlük miktarı aşmayın.",
+  "price": 458.9,
+  "rating": 4.7,
+  "reviewCount": 18,
+  "image": "/images/photos/saglikli-yasam-1.webp",
+  "images": [
+   "/images/photos/saglikli-yasam-1.webp",
+   "/images/products/40.webp",
+   "/images/products/40-2.webp",
+   "/images/photos/saglikli-yasam-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Hassas",
+  "variants": [
+   {
+    "id": "v-40-1",
+    "label": "60 kapsül",
+    "hex": "#e6b422",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-40-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#1d3f66",
+    "priceDelta": 367,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-41",
+  "slug": "luma-pudra-allik-seftali-6-g",
+  "title": "Luma Pudra Allık Şeftali 6 g",
+  "brandSlug": "luma",
+  "brand": "Luma",
+  "brandName": "Luma",
+  "categorySlug": "makyaj",
+  "categoryName": "Makyaj",
+  "type": "Allık",
+  "description": "Luma Pudra Allık Şeftali 6 g. Cildinize uygun tonu günlük makyajınıza kolayca ekleyin.",
+  "price": 358.9,
+  "oldPrice": 484.9,
+  "rating": 4.2,
+  "reviewCount": 55,
+  "image": "/images/products/41.webp",
+  "images": [
+   "/images/products/41.webp",
+   "/images/products/41-2.webp",
+   "/images/photos/makyaj-1.webp",
+   "/images/photos/makyaj-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Tüm Ciltler",
+  "variants": [
+   {
+    "id": "v-41-1",
+    "label": "Şeftali",
+    "hex": "#f0997d",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-41-2",
+    "label": "Gül Kurusu",
+    "hex": "#cf7d83",
+    "priceDelta": 0,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-42",
+  "slug": "bioderma-bariyer-onarici-nemlendirici-krem-50-ml",
+  "title": "Bioderma Bariyer Onarıcı Nemlendirici Krem 50 ml",
+  "brandSlug": "bioderma",
+  "brand": "Bioderma",
+  "brandName": "Bioderma",
+  "categorySlug": "cilt-bakim",
+  "categoryName": "Cilt Bakım",
+  "type": "Nemlendirici",
+  "description": "Bioderma Bariyer Onarıcı Nemlendirici Krem 50 ml. Temizlenmiş cilde uygulayın, sabah ve akşam kullanabilirsiniz.",
+  "price": 578.9,
+  "oldPrice": 679.9,
+  "rating": 4.9,
+  "reviewCount": 92,
+  "image": "/images/photos/cilt-bakim-2.webp",
+  "images": [
+   "/images/photos/cilt-bakim-2.webp",
+   "/images/products/42.webp",
+   "/images/products/42-2.webp",
+   "/images/photos/cilt-bakim-1.webp"
+  ],
+  "badge": "Yeni",
+  "campaignId": "cmp-2",
+  "skinType": "Karma",
+  "variants": [
+   {
+    "id": "v-42-1",
+    "label": "50 ml",
+    "hex": "#ffffff",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-42-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#1f6fae",
+    "priceDelta": 463,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-43",
+  "slug": "daily-lab-isi-koruyucu-sac-spreyi-200-ml",
+  "title": "Daily Lab Isı Koruyucu Saç Spreyi 200 ml",
+  "brandSlug": "watsons-lab",
+  "brand": "Daily Lab",
+  "brandName": "Daily Lab",
+  "categorySlug": "sac-bakim",
+  "categoryName": "Saç Bakım",
+  "type": "Saç Spreyi",
+  "description": "Daily Lab Isı Koruyucu Saç Spreyi 200 ml. Saç tipinize göre düzenli bakım rutininize ekleyin.",
+  "price": 238.9,
+  "oldPrice": 322.9,
+  "rating": 4.4,
+  "reviewCount": 129,
+  "image": "/images/products/43.webp",
+  "images": [
+   "/images/products/43.webp",
+   "/images/products/43-2.webp",
+   "/images/photos/sac-bakim-1.webp",
+   "/images/photos/sac-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Yağlı",
+  "variants": [
+   {
+    "id": "v-43-1",
+    "label": "200 ml",
+    "hex": "#33363d",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-43-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#f0b429",
+    "priceDelta": 191,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-44",
+  "slug": "seoul-glow-yesil-cayli-kagit-maske-25-ml",
+  "title": "Seoul Glow Yeşil Çaylı Kağıt Maske 25 ml",
+  "brandSlug": "banila-co",
+  "brand": "Seoul Glow",
+  "brandName": "Seoul Glow",
+  "categorySlug": "k-beauty",
+  "categoryName": "K-Beauty",
+  "type": "Maske",
+  "description": "Seoul Glow Yeşil Çaylı Kağıt Maske 25 ml. Kore usulü çok adımlı bakım rutinine uygundur.",
+  "price": 88.95,
+  "oldPrice": 119.9,
+  "rating": 3.9,
+  "reviewCount": 166,
+  "image": "/images/photos/k-beauty-1.webp",
+  "images": [
+   "/images/photos/k-beauty-1.webp",
+   "/images/products/44.webp",
+   "/images/products/44-2.webp",
+   "/images/photos/k-beauty-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Kuru",
+  "variants": [
+   {
+    "id": "v-44-1",
+    "label": "25 ml",
+    "hex": "#bfe0b1",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-44-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#4f8a43",
+    "priceDelta": 71,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-45",
+  "slug": "daily-lab-yumusak-dis-fircasi-2-li-2-adet",
+  "title": "Daily Lab Yumuşak Diş Fırçası 2'li 2 adet",
+  "brandSlug": "watsons-lab",
+  "brand": "Daily Lab",
+  "brandName": "Daily Lab",
+  "categorySlug": "kisisel-bakim",
+  "categoryName": "Kişisel Bakım",
+  "type": "Ağız Bakımı",
+  "description": "Daily Lab Yumuşak Diş Fırçası 2'li 2 adet. Tüm ailenin günlük bakımında kullanabileceği pratik bir ürün.",
+  "price": 88.95,
+  "oldPrice": 129.9,
+  "rating": 4.6,
+  "reviewCount": 203,
+  "image": "/images/products/45.webp",
+  "images": [
+   "/images/products/45.webp",
+   "/images/products/45-2.webp",
+   "/images/photos/kisisel-bakim-1.webp",
+   "/images/photos/kisisel-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Hassas",
+  "variants": [
+   {
+    "id": "v-45-1",
+    "label": "2 adet",
+    "hex": "#2f8f9e",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-45-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#f2647c",
+    "priceDelta": 71,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-46",
+  "slug": "barber-club-komurlu-yuz-temizleme-jeli-150-ml",
+  "title": "Barber Club Kömürlü Yüz Temizleme Jeli 150 ml",
+  "brandSlug": "barber-club",
+  "brand": "Barber Club",
+  "brandName": "Barber Club",
+  "categorySlug": "erkek-bakim",
+  "categoryName": "Erkek Bakım",
+  "type": "Temizleyici",
+  "description": "Barber Club Kömürlü Yüz Temizleme Jeli 150 ml. Tıraş, sakal ve yüz bakımı rutininizi tamamlar.",
+  "price": 178.9,
+  "oldPrice": 299.9,
+  "rating": 4.1,
+  "reviewCount": 240,
+  "image": "/images/products/46.webp",
+  "images": [
+   "/images/products/46.webp",
+   "/images/products/46-2.webp",
+   "/images/photos/erkek-bakim-1.webp",
+   "/images/photos/erkek-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Tüm Ciltler",
+  "variants": [
+   {
+    "id": "v-46-1",
+    "label": "150 ml",
+    "hex": "#2b2b2e",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-46-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#7b8794",
+    "priceDelta": 143,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-47",
+  "slug": "noir-co-okyanus-esintisi-edt-100-ml",
+  "title": "Noir & Co Okyanus Esintisi EDT 100 ml",
+  "brandSlug": "noir-co",
+  "brand": "Noir & Co",
+  "brandName": "Noir & Co",
+  "categorySlug": "parfum",
+  "categoryName": "Parfüm",
+  "type": "Erkek Parfüm",
+  "description": "Noir & Co Okyanus Esintisi EDT 100 ml. Nabız noktalarına sıkın, gün boyu kalıcı bir iz bırakır.",
+  "price": 1098.9,
+  "oldPrice": 1483.9,
+  "rating": 4.8,
+  "reviewCount": 37,
+  "image": "/images/products/47.webp",
+  "images": [
+   "/images/products/47.webp",
+   "/images/products/47-2.webp",
+   "/images/photos/parfum-1.webp",
+   "/images/photos/parfum-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Karma",
+  "variants": [
+   {
+    "id": "v-47-1",
+    "label": "100 ml",
+    "hex": "#6fb4dc",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-47-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#dfe6ea",
+    "priceDelta": 879,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-48",
+  "slug": "luma-goz-fari-fircasi",
+  "title": "Luma Göz Farı Fırçası",
+  "brandSlug": "luma",
+  "brand": "Luma",
+  "brandName": "Luma",
+  "categorySlug": "aksesuar",
+  "categoryName": "Aksesuar",
+  "type": "Makyaj Fırçası",
+  "description": "Luma Göz Farı Fırçası. Bakım ve makyaj rutininizi kolaylaştırır, temizlemesi pratiktir.",
+  "price": 148.9,
+  "oldPrice": 189.9,
+  "rating": 4.3,
+  "reviewCount": 74,
+  "image": "/images/photos/aksesuar-2.webp",
+  "images": [
+   "/images/photos/aksesuar-2.webp",
+   "/images/products/48.webp",
+   "/images/products/48-2.webp",
+   "/images/photos/aksesuar-1.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Yağlı",
+  "variants": [
+   {
+    "id": "v-48-1",
+    "label": "1 adet",
+    "hex": "#7fb8bf",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-48-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#d9d9d9",
+    "priceDelta": 119,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-49",
+  "slug": "evora-pamuk-esintisi-oda-spreyi-300-ml",
+  "title": "Evora Pamuk Esintisi Oda Spreyi 300 ml",
+  "brandSlug": "evora",
+  "brand": "Evora",
+  "brandName": "Evora",
+  "categorySlug": "ev-yasam",
+  "categoryName": "Ev ve Yaşam",
+  "type": "Oda Kokusu",
+  "description": "Evora Pamuk Esintisi Oda Spreyi 300 ml. Evinize ferah ve sıcak bir hava katar.",
+  "price": 128.9,
+  "oldPrice": 174.9,
+  "rating": 3.8,
+  "reviewCount": 111,
+  "image": "/images/products/49.webp",
+  "images": [
+   "/images/products/49.webp",
+   "/images/products/49-2.webp",
+   "/images/photos/ev-yasam-1.webp",
+   "/images/photos/ev-yasam-2.webp"
+  ],
+  "badge": "Yeni",
+  "campaignId": "cmp-1",
+  "skinType": "Kuru",
+  "variants": [
+   {
+    "id": "v-49-1",
+    "label": "300 ml",
+    "hex": "#cfe2f2",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-49-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 103,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-50",
+  "slug": "vitalis-kolajen-peptit-tozu-300-g",
+  "title": "Vitalis Kolajen Peptit Tozu 300 g",
+  "brandSlug": "vitalis",
+  "brand": "Vitalis",
+  "brandName": "Vitalis",
+  "categorySlug": "saglikli-yasam",
+  "categoryName": "Sağlıklı Yaşam",
+  "type": "Kolajen",
+  "description": "Vitalis Kolajen Peptit Tozu 300 g. Dengeli beslenmenize destek olur, önerilen günlük miktarı aşmayın.",
+  "price": 798.9,
+  "oldPrice": 939.9,
+  "rating": 4.5,
+  "reviewCount": 148,
+  "image": "/images/products/50.webp",
+  "images": [
+   "/images/products/50.webp",
+   "/images/products/50-2.webp",
+   "/images/photos/saglikli-yasam-1.webp",
+   "/images/photos/saglikli-yasam-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Hassas",
+  "variants": [
+   {
+    "id": "v-50-1",
+    "label": "300 g",
+    "hex": "#f7dfe7",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-50-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#c94f7c",
+    "priceDelta": 639,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-51",
+  "slug": "seoul-glow-parlak-dudak-yagi-visne-6-ml",
+  "title": "Seoul Glow Parlak Dudak Yağı Vişne 6 ml",
+  "brandSlug": "banila-co",
+  "brand": "Seoul Glow",
+  "brandName": "Seoul Glow",
+  "categorySlug": "makyaj",
+  "categoryName": "Makyaj",
+  "type": "Ruj",
+  "description": "Seoul Glow Parlak Dudak Yağı Vişne 6 ml. Cildinize uygun tonu günlük makyajınıza kolayca ekleyin.",
+  "price": 288.9,
+  "rating": 4.0,
+  "reviewCount": 185,
+  "image": "/images/photos/makyaj-2.webp",
+  "images": [
+   "/images/photos/makyaj-2.webp",
+   "/images/products/51.webp",
+   "/images/products/51-2.webp",
+   "/images/photos/makyaj-1.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Tüm Ciltler",
+  "variants": [
+   {
+    "id": "v-51-1",
+    "label": "04 Gül",
+    "hex": "#b8324a",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-51-2",
+    "label": "07 Mercan",
+    "hex": "#e0614f",
+    "priceDelta": 0,
+    "stock": 9
+   },
+   {
+    "id": "v-51-3",
+    "label": "11 Bordo",
+    "hex": "#7d1230",
+    "priceDelta": 0,
+    "stock": 6
+   }
+  ]
+ },
+ {
+  "id": "prd-52",
+  "slug": "dermacare-yagsiz-gunes-kremi-spf-50-50-ml",
+  "title": "DermaCare Yağsız Güneş Kremi SPF 50+ 50 ml",
+  "brandSlug": "mia-klinika",
+  "brand": "DermaCare",
+  "brandName": "DermaCare",
+  "categorySlug": "cilt-bakim",
+  "categoryName": "Cilt Bakım",
+  "type": "Güneş Kremi",
+  "description": "DermaCare Yağsız Güneş Kremi SPF 50+ 50 ml. Temizlenmiş cilde uygulayın, sabah ve akşam kullanabilirsiniz.",
+  "price": 518.9,
+  "rating": 4.7,
+  "reviewCount": 222,
+  "image": "/images/products/52.webp",
+  "images": [
+   "/images/products/52.webp",
+   "/images/products/52-2.webp",
+   "/images/photos/cilt-bakim-1.webp",
+   "/images/photos/cilt-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Karma",
+  "variants": [
+   {
+    "id": "v-52-1",
+    "label": "50 ml",
+    "hex": "#fff3d6",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-52-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#f29a1f",
+    "priceDelta": 415,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-53",
+  "slug": "daily-lab-guclu-tutus-sac-kopugu-250-ml",
+  "title": "Daily Lab Güçlü Tutuş Saç Köpüğü 250 ml",
+  "brandSlug": "watsons-lab",
+  "brand": "Daily Lab",
+  "brandName": "Daily Lab",
+  "categorySlug": "sac-bakim",
+  "categoryName": "Saç Bakım",
+  "type": "Şekillendirici",
+  "description": "Daily Lab Güçlü Tutuş Saç Köpüğü 250 ml. Saç tipinize göre düzenli bakım rutininize ekleyin.",
+  "price": 178.9,
+  "rating": 4.2,
+  "reviewCount": 19,
+  "image": "/images/products/53.webp",
+  "images": [
+   "/images/products/53.webp",
+   "/images/products/53-2.webp",
+   "/images/photos/sac-bakim-1.webp",
+   "/images/photos/sac-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Yağlı",
+  "variants": [
+   {
+    "id": "v-53-1",
+    "label": "250 ml",
+    "hex": "#7b4fa3",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-53-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 143,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-54",
+  "slug": "seoul-glow-pdrn-canlandirici-serum-30-ml",
+  "title": "Seoul Glow PDRN Canlandırıcı Serum 30 ml",
+  "brandSlug": "banila-co",
+  "brand": "Seoul Glow",
+  "brandName": "Seoul Glow",
+  "categorySlug": "k-beauty",
+  "categoryName": "K-Beauty",
+  "type": "Serum",
+  "description": "Seoul Glow PDRN Canlandırıcı Serum 30 ml. Kore usulü çok adımlı bakım rutinine uygundur.",
+  "price": 1098.9,
+  "rating": 4.9,
+  "reviewCount": 56,
+  "image": "/images/products/54.webp",
+  "images": [
+   "/images/products/54.webp",
+   "/images/products/54-2.webp",
+   "/images/photos/k-beauty-1.webp",
+   "/images/photos/k-beauty-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Kuru",
+  "variants": [
+   {
+    "id": "v-54-1",
+    "label": "30 ml",
+    "hex": "#f3a9bd",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-54-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 879,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-55",
+  "slug": "daily-lab-pudra-ferahligi-roll-on-50-ml",
+  "title": "Daily Lab Pudra Ferahlığı Roll-On 50 ml",
+  "brandSlug": "watsons-lab",
+  "brand": "Daily Lab",
+  "brandName": "Daily Lab",
+  "categorySlug": "kisisel-bakim",
+  "categoryName": "Kişisel Bakım",
+  "type": "Deodorant",
+  "description": "Daily Lab Pudra Ferahlığı Roll-On 50 ml. Tüm ailenin günlük bakımında kullanabileceği pratik bir ürün.",
+  "price": 108.9,
+  "rating": 4.4,
+  "reviewCount": 93,
+  "image": "/images/products/55.webp",
+  "images": [
+   "/images/products/55.webp",
+   "/images/products/55-2.webp",
+   "/images/photos/kisisel-bakim-1.webp",
+   "/images/photos/kisisel-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Hassas",
+  "variants": [
+   {
+    "id": "v-55-1",
+    "label": "50 ml",
+    "hex": "#f7dbe5",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-55-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 87,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-56",
+  "slug": "barber-club-3-u-1-arada-dus-jeli-400-ml",
+  "title": "Barber Club 3'ü 1 Arada Duş Jeli 400 ml",
+  "brandSlug": "barber-club",
+  "brand": "Barber Club",
+  "brandName": "Barber Club",
+  "categorySlug": "erkek-bakim",
+  "categoryName": "Erkek Bakım",
+  "type": "Duş Jeli",
+  "description": "Barber Club 3'ü 1 Arada Duş Jeli 400 ml. Tıraş, sakal ve yüz bakımı rutininizi tamamlar.",
+  "price": 158.9,
+  "rating": 3.9,
+  "reviewCount": 130,
+  "image": "/images/products/56.webp",
+  "images": [
+   "/images/products/56.webp",
+   "/images/products/56-2.webp",
+   "/images/photos/erkek-bakim-1.webp",
+   "/images/photos/erkek-bakim-2.webp"
+  ],
+  "badge": "Yeni",
+  "campaignId": "cmp-2",
+  "skinType": "Tüm Ciltler",
+  "variants": [
+   {
+    "id": "v-56-1",
+    "label": "400 ml",
+    "hex": "#22303d",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-56-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#4fa3b0",
+    "priceDelta": 127,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-57",
+  "slug": "luma-vanilya-vucut-spreyi-200-ml",
+  "title": "Luma Vanilya Vücut Spreyi 200 ml",
+  "brandSlug": "luma",
+  "brand": "Luma",
+  "brandName": "Luma",
+  "categorySlug": "parfum",
+  "categoryName": "Parfüm",
+  "type": "Vücut Spreyi",
+  "description": "Luma Vanilya Vücut Spreyi 200 ml. Nabız noktalarına sıkın, gün boyu kalıcı bir iz bırakır.",
+  "price": 258.9,
+  "rating": 4.6,
+  "reviewCount": 167,
+  "image": "/images/products/57.webp",
+  "images": [
+   "/images/products/57.webp",
+   "/images/products/57-2.webp",
+   "/images/photos/parfum-1.webp",
+   "/images/photos/parfum-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Karma",
+  "variants": [
+   {
+    "id": "v-57-1",
+    "label": "200 ml",
+    "hex": "#f6e3b8",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-57-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 207,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-58",
+  "slug": "daily-lab-dolasik-acici-sac-fircasi",
+  "title": "Daily Lab Dolaşık Açıcı Saç Fırçası",
+  "brandSlug": "watsons-lab",
+  "brand": "Daily Lab",
+  "brandName": "Daily Lab",
+  "categorySlug": "aksesuar",
+  "categoryName": "Aksesuar",
+  "type": "Saç Fırçası",
+  "description": "Daily Lab Dolaşık Açıcı Saç Fırçası. Bakım ve makyaj rutininizi kolaylaştırır, temizlemesi pratiktir.",
+  "price": 178.9,
+  "rating": 4.1,
+  "reviewCount": 204,
+  "image": "/images/products/58.webp",
+  "images": [
+   "/images/products/58.webp",
+   "/images/products/58-2.webp",
+   "/images/photos/aksesuar-1.webp",
+   "/images/photos/aksesuar-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Yağlı",
+  "variants": [
+   {
+    "id": "v-58-1",
+    "label": "1 adet",
+    "hex": "#2f8f9e",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-58-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#22303d",
+    "priceDelta": 143,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-59",
+  "slug": "evora-yumusak-keten-camasir-parfumu-250-ml",
+  "title": "Evora Yumuşak Keten Çamaşır Parfümü 250 ml",
+  "brandSlug": "evora",
+  "brand": "Evora",
+  "brandName": "Evora",
+  "categorySlug": "ev-yasam",
+  "categoryName": "Ev ve Yaşam",
+  "type": "Çamaşır",
+  "description": "Evora Yumuşak Keten Çamaşır Parfümü 250 ml. Evinize ferah ve sıcak bir hava katar.",
+  "price": 198.9,
+  "rating": 4.8,
+  "reviewCount": 241,
+  "image": "/images/products/59.webp",
+  "images": [
+   "/images/products/59.webp",
+   "/images/products/59-2.webp",
+   "/images/photos/ev-yasam-1.webp",
+   "/images/photos/ev-yasam-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Kuru",
+  "variants": [
+   {
+    "id": "v-59-1",
+    "label": "250 ml",
+    "hex": "#dfe9d8",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-59-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 159,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-60",
+  "slug": "vitalis-d3-vitamini-damla-20-ml",
+  "title": "Vitalis D3 Vitamini Damla 20 ml",
+  "brandSlug": "vitalis",
+  "brand": "Vitalis",
+  "brandName": "Vitalis",
+  "categorySlug": "saglikli-yasam",
+  "categoryName": "Sağlıklı Yaşam",
+  "type": "Vitamin",
+  "description": "Vitalis D3 Vitamini Damla 20 ml. Dengeli beslenmenize destek olur, önerilen günlük miktarı aşmayın.",
+  "price": 188.9,
+  "rating": 4.3,
+  "reviewCount": 38,
+  "image": "/images/products/60.webp",
+  "images": [
+   "/images/products/60.webp",
+   "/images/products/60-2.webp",
+   "/images/photos/saglikli-yasam-1.webp",
+   "/images/photos/saglikli-yasam-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Hassas",
+  "variants": [
+   {
+    "id": "v-60-1",
+    "label": "20 ml",
+    "hex": "#f4c531",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-60-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 151,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-61",
+  "slug": "nyx-lab-kapatici-serum-02-acik-8-ml",
+  "title": "NYX Lab Kapatıcı Serum 02 Açık 8 ml",
+  "brandSlug": "nyx-pro",
+  "brand": "NYX Lab",
+  "brandName": "NYX Lab",
+  "categorySlug": "makyaj",
+  "categoryName": "Makyaj",
+  "type": "Kapatıcı",
+  "description": "NYX Lab Kapatıcı Serum 02 Açık 8 ml. Cildinize uygun tonu günlük makyajınıza kolayca ekleyin.",
+  "price": 478.9,
+  "oldPrice": 598.9,
+  "rating": 3.8,
+  "reviewCount": 75,
+  "image": "/images/products/61.webp",
+  "images": [
+   "/images/products/61.webp",
+   "/images/products/61-2.webp",
+   "/images/photos/makyaj-1.webp",
+   "/images/photos/makyaj-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Tüm Ciltler",
+  "variants": [
+   {
+    "id": "v-61-1",
+    "label": "02 Açık",
+    "hex": "#ecc7a4",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-61-2",
+    "label": "05 Orta",
+    "hex": "#d2a077",
+    "priceDelta": 0,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-62",
+  "slug": "botanica-niacinamide-gozenek-serumu-30-ml",
+  "title": "Botanica Niacinamide Gözenek Serumu 30 ml",
+  "brandSlug": "sinoz",
+  "brand": "Botanica",
+  "brandName": "Botanica",
+  "categorySlug": "cilt-bakim",
+  "categoryName": "Cilt Bakım",
+  "type": "Serum",
+  "description": "Botanica Niacinamide Gözenek Serumu 30 ml. Temizlenmiş cilde uygulayın, sabah ve akşam kullanabilirsiniz.",
+  "price": 348.9,
+  "oldPrice": 579.9,
+  "rating": 4.5,
+  "reviewCount": 112,
+  "image": "/images/products/62.webp",
+  "images": [
+   "/images/products/62.webp",
+   "/images/products/62-2.webp",
+   "/images/photos/cilt-bakim-1.webp",
+   "/images/photos/cilt-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Karma",
+  "variants": [
+   {
+    "id": "v-62-1",
+    "label": "30 ml",
+    "hex": "#7fae8b",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-62-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#1d1d1f",
+    "priceDelta": 279,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-63",
+  "slug": "garnier-besleyici-sac-bakim-yagi-100-ml",
+  "title": "Garnier Besleyici Saç Bakım Yağı 100 ml",
+  "brandSlug": "garnier",
+  "brand": "Garnier",
+  "brandName": "Garnier",
+  "categorySlug": "sac-bakim",
+  "categoryName": "Saç Bakım",
+  "type": "Saç Yağı",
+  "description": "Garnier Besleyici Saç Bakım Yağı 100 ml. Saç tipinize göre düzenli bakım rutininize ekleyin.",
+  "price": 298.9,
+  "oldPrice": 373.9,
+  "rating": 4.0,
+  "reviewCount": 149,
+  "image": "/images/products/63.webp",
+  "images": [
+   "/images/products/63.webp",
+   "/images/products/63-2.webp",
+   "/images/photos/sac-bakim-1.webp",
+   "/images/photos/sac-bakim-2.webp"
+  ],
+  "badge": "Yeni",
+  "campaignId": "cmp-2",
+  "skinType": "Yağlı",
+  "variants": [
+   {
+    "id": "v-63-1",
+    "label": "100 ml",
+    "hex": "#e0a52e",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-63-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#4b2e0b",
+    "priceDelta": 239,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-64",
+  "slug": "seoul-glow-cushion-fondoten-21-isilti-15-g",
+  "title": "Seoul Glow Cushion Fondöten 21 Işıltı 15 g",
+  "brandSlug": "banila-co",
+  "brand": "Seoul Glow",
+  "brandName": "Seoul Glow",
+  "categorySlug": "k-beauty",
+  "categoryName": "K-Beauty",
+  "type": "Fondöten",
+  "description": "Seoul Glow Cushion Fondöten 21 Işıltı 15 g. Kore usulü çok adımlı bakım rutinine uygundur.",
+  "price": 1048.9,
+  "oldPrice": 1309.9,
+  "rating": 4.7,
+  "reviewCount": 186,
+  "image": "/images/products/64.webp",
+  "images": [
+   "/images/products/64.webp",
+   "/images/products/64-2.webp",
+   "/images/photos/k-beauty-1.webp",
+   "/images/photos/k-beauty-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Kuru",
+  "variants": [
+   {
+    "id": "v-64-1",
+    "label": "120 Açık",
+    "hex": "#ecc7a4",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-64-2",
+    "label": "210 Bej",
+    "hex": "#dcae86",
+    "priceDelta": 0,
+    "stock": 9
+   },
+   {
+    "id": "v-64-3",
+    "label": "310 Buğday",
+    "hex": "#c48e63",
+    "priceDelta": 0,
+    "stock": 6
+   }
+  ]
+ },
+ {
+  "id": "prd-65",
+  "slug": "daily-lab-48-saat-etkili-deodorant-150-ml",
+  "title": "Daily Lab 48 Saat Etkili Deodorant 150 ml",
+  "brandSlug": "watsons-lab",
+  "brand": "Daily Lab",
+  "brandName": "Daily Lab",
+  "categorySlug": "kisisel-bakim",
+  "categoryName": "Kişisel Bakım",
+  "type": "Deodorant",
+  "description": "Daily Lab 48 Saat Etkili Deodorant 150 ml. Tüm ailenin günlük bakımında kullanabileceği pratik bir ürün.",
+  "price": 138.9,
+  "oldPrice": 189.9,
+  "rating": 4.2,
+  "reviewCount": 223,
+  "image": "/images/products/65.webp",
+  "images": [
+   "/images/products/65.webp",
+   "/images/products/65-2.webp",
+   "/images/photos/kisisel-bakim-1.webp",
+   "/images/photos/kisisel-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Hassas",
+  "variants": [
+   {
+    "id": "v-65-1",
+    "label": "150 ml",
+    "hex": "#ffffff",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-65-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#2f8f9e",
+    "priceDelta": 111,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-66",
+  "slug": "barber-club-ferah-deniz-deodorant-150-ml",
+  "title": "Barber Club Ferah Deniz Deodorant 150 ml",
+  "brandSlug": "barber-club",
+  "brand": "Barber Club",
+  "brandName": "Barber Club",
+  "categorySlug": "erkek-bakim",
+  "categoryName": "Erkek Bakım",
+  "type": "Deodorant",
+  "description": "Barber Club Ferah Deniz Deodorant 150 ml. Tıraş, sakal ve yüz bakımı rutininizi tamamlar.",
+  "price": 148.9,
+  "oldPrice": 209.9,
+  "rating": 4.9,
+  "reviewCount": 20,
+  "image": "/images/products/66.webp",
+  "images": [
+   "/images/products/66.webp",
+   "/images/products/66-2.webp",
+   "/images/photos/erkek-bakim-1.webp",
+   "/images/photos/erkek-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Tüm Ciltler",
+  "variants": [
+   {
+    "id": "v-66-1",
+    "label": "150 ml",
+    "hex": "#2d6fa3",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-66-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#17171a",
+    "priceDelta": 119,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-67",
+  "slug": "luma-kiraz-cicegi-vucut-spreyi-200-ml",
+  "title": "Luma Kiraz Çiçeği Vücut Spreyi 200 ml",
+  "brandSlug": "luma",
+  "brand": "Luma",
+  "brandName": "Luma",
+  "categorySlug": "parfum",
+  "categoryName": "Parfüm",
+  "type": "Vücut Spreyi",
+  "description": "Luma Kiraz Çiçeği Vücut Spreyi 200 ml. Nabız noktalarına sıkın, gün boyu kalıcı bir iz bırakır.",
+  "price": 258.9,
+  "oldPrice": 323.9,
+  "rating": 4.4,
+  "reviewCount": 57,
+  "image": "/images/products/67.webp",
+  "images": [
+   "/images/products/67.webp",
+   "/images/products/67-2.webp",
+   "/images/photos/parfum-1.webp",
+   "/images/photos/parfum-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Karma",
+  "variants": [
+   {
+    "id": "v-67-1",
+    "label": "200 ml",
+    "hex": "#f9c5d3",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-67-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 207,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-68",
+  "slug": "botanica-ahsap-sac-fircasi",
+  "title": "Botanica Ahşap Saç Fırçası",
+  "brandSlug": "sinoz",
+  "brand": "Botanica",
+  "brandName": "Botanica",
+  "categorySlug": "aksesuar",
+  "categoryName": "Aksesuar",
+  "type": "Saç Fırçası",
+  "description": "Botanica Ahşap Saç Fırçası. Bakım ve makyaj rutininizi kolaylaştırır, temizlemesi pratiktir.",
+  "price": 238.9,
+  "oldPrice": 279.9,
+  "rating": 3.9,
+  "reviewCount": 94,
+  "image": "/images/products/68.webp",
+  "images": [
+   "/images/products/68.webp",
+   "/images/products/68-2.webp",
+   "/images/photos/aksesuar-1.webp",
+   "/images/photos/aksesuar-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Yağlı",
+  "variants": [
+   {
+    "id": "v-68-1",
+    "label": "1 adet",
+    "hex": "#b98352",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-68-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#4b2e17",
+    "priceDelta": 191,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-69",
+  "slug": "evora-limonlu-yuzey-temizleyici-500-ml",
+  "title": "Evora Limonlu Yüzey Temizleyici 500 ml",
+  "brandSlug": "evora",
+  "brand": "Evora",
+  "brandName": "Evora",
+  "categorySlug": "ev-yasam",
+  "categoryName": "Ev ve Yaşam",
+  "type": "Temizlik",
+  "description": "Evora Limonlu Yüzey Temizleyici 500 ml. Evinize ferah ve sıcak bir hava katar.",
+  "price": 108.9,
+  "oldPrice": 136.9,
+  "rating": 4.6,
+  "reviewCount": 131,
+  "image": "/images/products/69.webp",
+  "images": [
+   "/images/products/69.webp",
+   "/images/products/69-2.webp",
+   "/images/photos/ev-yasam-1.webp",
+   "/images/photos/ev-yasam-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Kuru",
+  "variants": [
+   {
+    "id": "v-69-1",
+    "label": "500 ml",
+    "hex": "#fbe27a",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-69-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#4f8a43",
+    "priceDelta": 87,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-70",
+  "slug": "vitalis-probiyotik-kapsul-30-kapsul",
+  "title": "Vitalis Probiyotik Kapsül 30 kapsül",
+  "brandSlug": "vitalis",
+  "brand": "Vitalis",
+  "brandName": "Vitalis",
+  "categorySlug": "saglikli-yasam",
+  "categoryName": "Sağlıklı Yaşam",
+  "type": "Probiyotik",
+  "description": "Vitalis Probiyotik Kapsül 30 kapsül. Dengeli beslenmenize destek olur, önerilen günlük miktarı aşmayın.",
+  "price": 428.9,
+  "oldPrice": 709.9,
+  "rating": 4.1,
+  "reviewCount": 168,
+  "image": "/images/products/70.webp",
+  "images": [
+   "/images/products/70.webp",
+   "/images/products/70-2.webp",
+   "/images/photos/saglikli-yasam-1.webp",
+   "/images/photos/saglikli-yasam-2.webp"
+  ],
+  "badge": "Yeni",
+  "campaignId": "cmp-1",
+  "skinType": "Hassas",
+  "variants": [
+   {
+    "id": "v-70-1",
+    "label": "30 kapsül",
+    "hex": "#4fa77a",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-70-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 343,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-71",
+  "slug": "luma-uzun-sure-kalici-oje-bordo-11-ml",
+  "title": "Luma Uzun Süre Kalıcı Oje Bordo 11 ml",
+  "brandSlug": "luma",
+  "brand": "Luma",
+  "brandName": "Luma",
+  "categorySlug": "makyaj",
+  "categoryName": "Makyaj",
+  "type": "Oje",
+  "description": "Luma Uzun Süre Kalıcı Oje Bordo 11 ml. Cildinize uygun tonu günlük makyajınıza kolayca ekleyin.",
+  "price": 128.9,
+  "rating": 4.8,
+  "reviewCount": 205,
+  "image": "/images/products/71.webp",
+  "images": [
+   "/images/products/71.webp",
+   "/images/products/71-2.webp",
+   "/images/photos/makyaj-1.webp",
+   "/images/photos/makyaj-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Tüm Ciltler",
+  "variants": [
+   {
+    "id": "v-71-1",
+    "label": "Bordo",
+    "hex": "#7d1230",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-71-2",
+    "label": "Nude",
+    "hex": "#d9a58f",
+    "priceDelta": 0,
+    "stock": 9
+   },
+   {
+    "id": "v-71-3",
+    "label": "Kırmızı",
+    "hex": "#c8202f",
+    "priceDelta": 0,
+    "stock": 6
+   }
+  ]
+ },
+ {
+  "id": "prd-72",
+  "slug": "botanica-kil-bazli-arindirici-maske-100-ml",
+  "title": "Botanica Kil Bazlı Arındırıcı Maske 100 ml",
+  "brandSlug": "sinoz",
+  "brand": "Botanica",
+  "brandName": "Botanica",
+  "categorySlug": "cilt-bakim",
+  "categoryName": "Cilt Bakım",
+  "type": "Maske",
+  "description": "Botanica Kil Bazlı Arındırıcı Maske 100 ml. Temizlenmiş cilde uygulayın, sabah ve akşam kullanabilirsiniz.",
+  "price": 278.9,
+  "rating": 4.3,
+  "reviewCount": 242,
+  "image": "/images/products/72.webp",
+  "images": [
+   "/images/products/72.webp",
+   "/images/products/72-2.webp",
+   "/images/photos/cilt-bakim-1.webp",
+   "/images/photos/cilt-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Karma",
+  "variants": [
+   {
+    "id": "v-72-1",
+    "label": "100 ml",
+    "hex": "#8fa58a",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-72-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#33463a",
+    "priceDelta": 223,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-73",
+  "slug": "daily-lab-kuru-sampuan-ferah-pudra-200-ml",
+  "title": "Daily Lab Kuru Şampuan Ferah Pudra 200 ml",
+  "brandSlug": "watsons-lab",
+  "brand": "Daily Lab",
+  "brandName": "Daily Lab",
+  "categorySlug": "sac-bakim",
+  "categoryName": "Saç Bakım",
+  "type": "Şampuan",
+  "description": "Daily Lab Kuru Şampuan Ferah Pudra 200 ml. Saç tipinize göre düzenli bakım rutininize ekleyin.",
+  "price": 168.9,
+  "rating": 3.8,
+  "reviewCount": 39,
+  "image": "/images/products/73.webp",
+  "images": [
+   "/images/products/73.webp",
+   "/images/products/73-2.webp",
+   "/images/photos/sac-bakim-1.webp",
+   "/images/photos/sac-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Yağlı",
+  "variants": [
+   {
+    "id": "v-73-1",
+    "label": "200 ml",
+    "hex": "#a9d8e6",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-73-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#2f8f9e",
+    "priceDelta": 135,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-74",
+  "slug": "seoul-glow-yumusak-temizleme-balmi-100-ml",
+  "title": "Seoul Glow Yumuşak Temizleme Balmı 100 ml",
+  "brandSlug": "banila-co",
+  "brand": "Seoul Glow",
+  "brandName": "Seoul Glow",
+  "categorySlug": "k-beauty",
+  "categoryName": "K-Beauty",
+  "type": "Temizleyici",
+  "description": "Seoul Glow Yumuşak Temizleme Balmı 100 ml. Kore usulü çok adımlı bakım rutinine uygundur.",
+  "price": 848.9,
+  "rating": 4.5,
+  "reviewCount": 76,
+  "image": "/images/products/74.webp",
+  "images": [
+   "/images/products/74.webp",
+   "/images/products/74-2.webp",
+   "/images/photos/k-beauty-1.webp",
+   "/images/photos/k-beauty-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Kuru",
+  "variants": [
+   {
+    "id": "v-74-1",
+    "label": "100 ml",
+    "hex": "#fbd0dc",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-74-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 679,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-75",
+  "slug": "botanica-zeytinyagli-dogal-sabun-100-g",
+  "title": "Botanica Zeytinyağlı Doğal Sabun 100 g",
+  "brandSlug": "sinoz",
+  "brand": "Botanica",
+  "brandName": "Botanica",
+  "categorySlug": "kisisel-bakim",
+  "categoryName": "Kişisel Bakım",
+  "type": "Sabun",
+  "description": "Botanica Zeytinyağlı Doğal Sabun 100 g. Tüm ailenin günlük bakımında kullanabileceği pratik bir ürün.",
+  "price": 78.95,
+  "rating": 4.0,
+  "reviewCount": 113,
+  "image": "/images/photos/kisisel-bakim-1.webp",
+  "images": [
+   "/images/photos/kisisel-bakim-1.webp",
+   "/images/products/75.webp",
+   "/images/products/75-2.webp",
+   "/images/photos/kisisel-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Hassas",
+  "variants": [
+   {
+    "id": "v-75-1",
+    "label": "100 g",
+    "hex": "#c9cf9a",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-75-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#c9cf9a",
+    "priceDelta": 63,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-76",
+  "slug": "barber-club-enerji-veren-yuz-kremi-50-ml",
+  "title": "Barber Club Enerji Veren Yüz Kremi 50 ml",
+  "brandSlug": "barber-club",
+  "brand": "Barber Club",
+  "brandName": "Barber Club",
+  "categorySlug": "erkek-bakim",
+  "categoryName": "Erkek Bakım",
+  "type": "Nemlendirici",
+  "description": "Barber Club Enerji Veren Yüz Kremi 50 ml. Tıraş, sakal ve yüz bakımı rutininizi tamamlar.",
+  "price": 318.9,
+  "rating": 4.7,
+  "reviewCount": 150,
+  "image": "/images/products/76.webp",
+  "images": [
+   "/images/products/76.webp",
+   "/images/products/76-2.webp",
+   "/images/photos/erkek-bakim-1.webp",
+   "/images/photos/erkek-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Tüm Ciltler",
+  "variants": [
+   {
+    "id": "v-76-1",
+    "label": "50 ml",
+    "hex": "#3a4654",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-76-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#17171a",
+    "priceDelta": 255,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-77",
+  "slug": "noir-co-sedir-agaci-edp-75-ml",
+  "title": "Noir & Co Sedir Ağacı EDP 75 ml",
+  "brandSlug": "noir-co",
+  "brand": "Noir & Co",
+  "brandName": "Noir & Co",
+  "categorySlug": "parfum",
+  "categoryName": "Parfüm",
+  "type": "Erkek Parfüm",
+  "description": "Noir & Co Sedir Ağacı EDP 75 ml. Nabız noktalarına sıkın, gün boyu kalıcı bir iz bırakır.",
+  "price": 1498.9,
+  "rating": 4.2,
+  "reviewCount": 187,
+  "image": "/images/products/77.webp",
+  "images": [
+   "/images/products/77.webp",
+   "/images/products/77-2.webp",
+   "/images/photos/parfum-1.webp",
+   "/images/photos/parfum-2.webp"
+  ],
+  "badge": "Yeni",
+  "campaignId": "cmp-1",
+  "skinType": "Karma",
+  "variants": [
+   {
+    "id": "v-77-1",
+    "label": "75 ml",
+    "hex": "#6d8a5b",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-77-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#2c2119",
+    "priceDelta": 1199,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-78",
+  "slug": "luma-kompakt-ayna-rose",
+  "title": "Luma Kompakt Ayna Rose",
+  "brandSlug": "luma",
+  "brand": "Luma",
+  "brandName": "Luma",
+  "categorySlug": "aksesuar",
+  "categoryName": "Aksesuar",
+  "type": "Ayna",
+  "description": "Luma Kompakt Ayna Rose. Bakım ve makyaj rutininizi kolaylaştırır, temizlemesi pratiktir.",
+  "price": 168.9,
+  "rating": 4.9,
+  "reviewCount": 224,
+  "image": "/images/products/78.webp",
+  "images": [
+   "/images/products/78.webp",
+   "/images/products/78-2.webp",
+   "/images/photos/aksesuar-1.webp",
+   "/images/photos/aksesuar-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Yağlı",
+  "variants": [
+   {
+    "id": "v-78-1",
+    "label": "1 adet",
+    "hex": "#e7b7a9",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-78-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#e7b7a9",
+    "priceDelta": 135,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-79",
+  "slug": "evora-tarcin-portakal-kokulu-mum-200-g",
+  "title": "Evora Tarçın & Portakal Kokulu Mum 200 g",
+  "brandSlug": "evora",
+  "brand": "Evora",
+  "brandName": "Evora",
+  "categorySlug": "ev-yasam",
+  "categoryName": "Ev ve Yaşam",
+  "type": "Mum",
+  "description": "Evora Tarçın & Portakal Kokulu Mum 200 g. Evinize ferah ve sıcak bir hava katar.",
+  "price": 318.9,
+  "rating": 4.4,
+  "reviewCount": 21,
+  "image": "/images/products/79.webp",
+  "images": [
+   "/images/products/79.webp",
+   "/images/products/79-2.webp",
+   "/images/photos/ev-yasam-1.webp",
+   "/images/photos/ev-yasam-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Kuru",
+  "variants": [
+   {
+    "id": "v-79-1",
+    "label": "200 g",
+    "hex": "#e08a3a",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-79-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#6b3f12",
+    "priceDelta": 255,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-80",
+  "slug": "vitalis-melisa-bitki-cayi-20-poset",
+  "title": "Vitalis Melisa Bitki Çayı 20 poşet",
+  "brandSlug": "vitalis",
+  "brand": "Vitalis",
+  "brandName": "Vitalis",
+  "categorySlug": "saglikli-yasam",
+  "categoryName": "Sağlıklı Yaşam",
+  "type": "Bitki Çayı",
+  "description": "Vitalis Melisa Bitki Çayı 20 poşet. Dengeli beslenmenize destek olur, önerilen günlük miktarı aşmayın.",
+  "price": 78.95,
+  "rating": 3.9,
+  "reviewCount": 58,
+  "image": "/images/products/80.webp",
+  "images": [
+   "/images/products/80.webp",
+   "/images/products/80-2.webp",
+   "/images/photos/saglikli-yasam-1.webp",
+   "/images/photos/saglikli-yasam-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Hassas",
+  "variants": [
+   {
+    "id": "v-80-1",
+    "label": "20 poşet",
+    "hex": "#a9cf8f",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-80-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#3f7a35",
+    "priceDelta": 63,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-81",
+  "slug": "luma-matlastirici-transparan-pudra-9-g",
+  "title": "Luma Matlaştırıcı Transparan Pudra 9 g",
+  "brandSlug": "luma",
+  "brand": "Luma",
+  "brandName": "Luma",
+  "categorySlug": "makyaj",
+  "categoryName": "Makyaj",
+  "type": "Pudra",
+  "description": "Luma Matlaştırıcı Transparan Pudra 9 g. Cildinize uygun tonu günlük makyajınıza kolayca ekleyin.",
+  "price": 388.9,
+  "oldPrice": 583.9,
+  "rating": 4.6,
+  "reviewCount": 95,
+  "image": "/images/products/81.webp",
+  "images": [
+   "/images/products/81.webp",
+   "/images/products/81-2.webp",
+   "/images/photos/makyaj-1.webp",
+   "/images/photos/makyaj-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Tüm Ciltler",
+  "variants": [
+   {
+    "id": "v-81-1",
+    "label": "9 g",
+    "hex": "#efdcc8",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-81-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#2a2024",
+    "priceDelta": 311,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-82",
+  "slug": "dermacare-kafeinli-goz-cevresi-jeli-15-ml",
+  "title": "DermaCare Kafeinli Göz Çevresi Jeli 15 ml",
+  "brandSlug": "mia-klinika",
+  "brand": "DermaCare",
+  "brandName": "DermaCare",
+  "categorySlug": "cilt-bakim",
+  "categoryName": "Cilt Bakım",
+  "type": "Göz Bakımı",
+  "description": "DermaCare Kafeinli Göz Çevresi Jeli 15 ml. Temizlenmiş cilde uygulayın, sabah ve akşam kullanabilirsiniz.",
+  "price": 328.9,
+  "oldPrice": 469.9,
+  "rating": 4.1,
+  "reviewCount": 132,
+  "image": "/images/products/82.webp",
+  "images": [
+   "/images/products/82.webp",
+   "/images/products/82-2.webp",
+   "/images/photos/cilt-bakim-1.webp",
+   "/images/photos/cilt-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Karma",
+  "variants": [
+   {
+    "id": "v-82-1",
+    "label": "15 ml",
+    "hex": "#d9f0ee",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-82-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#2f8f8a",
+    "priceDelta": 263,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-83",
+  "slug": "garnier-kalici-sac-boyasi-7-1-kumral",
+  "title": "Garnier Kalıcı Saç Boyası 7.1 Kumral",
+  "brandSlug": "garnier",
+  "brand": "Garnier",
+  "brandName": "Garnier",
+  "categorySlug": "sac-bakim",
+  "categoryName": "Saç Bakım",
+  "type": "Saç Boyası",
+  "description": "Garnier Kalıcı Saç Boyası 7.1 Kumral. Saç tipinize göre düzenli bakım rutininize ekleyin.",
+  "price": 208.9,
+  "oldPrice": 313.9,
+  "rating": 4.8,
+  "reviewCount": 169,
+  "image": "/images/products/83.webp",
+  "images": [
+   "/images/products/83.webp",
+   "/images/products/83-2.webp",
+   "/images/photos/sac-bakim-1.webp",
+   "/images/photos/sac-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Yağlı",
+  "variants": [
+   {
+    "id": "v-83-1",
+    "label": "1 adet",
+    "hex": "#b98a5e",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-83-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#5a3a20",
+    "priceDelta": 167,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-84",
+  "slug": "seoul-glow-nem-kalkani-gunes-stigi-spf-50-20-g",
+  "title": "Seoul Glow Nem Kalkanı Güneş Stiği SPF 50+ 20 g",
+  "brandSlug": "banila-co",
+  "brand": "Seoul Glow",
+  "brandName": "Seoul Glow",
+  "categorySlug": "k-beauty",
+  "categoryName": "K-Beauty",
+  "type": "Güneş Kremi",
+  "description": "Seoul Glow Nem Kalkanı Güneş Stiği SPF 50+ 20 g. Kore usulü çok adımlı bakım rutinine uygundur.",
+  "price": 748.9,
+  "oldPrice": 879.9,
+  "rating": 4.3,
+  "reviewCount": 206,
+  "image": "/images/products/84.webp",
+  "images": [
+   "/images/products/84.webp",
+   "/images/products/84-2.webp",
+   "/images/photos/k-beauty-1.webp",
+   "/images/photos/k-beauty-2.webp"
+  ],
+  "badge": "Yeni",
+  "campaignId": "cmp-2",
+  "skinType": "Kuru",
+  "variants": [
+   {
+    "id": "v-84-1",
+    "label": "20 g",
+    "hex": "#ffe28a",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-84-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 599,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-85",
+  "slug": "daily-lab-nazik-sivi-el-sabunu-300-ml",
+  "title": "Daily Lab Nazik Sıvı El Sabunu 300 ml",
+  "brandSlug": "watsons-lab",
+  "brand": "Daily Lab",
+  "brandName": "Daily Lab",
+  "categorySlug": "kisisel-bakim",
+  "categoryName": "Kişisel Bakım",
+  "type": "Sabun",
+  "description": "Daily Lab Nazik Sıvı El Sabunu 300 ml. Tüm ailenin günlük bakımında kullanabileceği pratik bir ürün.",
+  "price": 88.95,
+  "oldPrice": 109.9,
+  "rating": 3.8,
+  "reviewCount": 243,
+  "image": "/images/products/85.webp",
+  "images": [
+   "/images/products/85.webp",
+   "/images/products/85-2.webp",
+   "/images/photos/kisisel-bakim-1.webp",
+   "/images/photos/kisisel-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Hassas",
+  "variants": [
+   {
+    "id": "v-85-1",
+    "label": "300 ml",
+    "hex": "#bfe3e8",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-85-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 71,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-86",
+  "slug": "barber-club-kepek-karsiti-sampuan-400-ml",
+  "title": "Barber Club Kepek Karşıtı Şampuan 400 ml",
+  "brandSlug": "barber-club",
+  "brand": "Barber Club",
+  "brandName": "Barber Club",
+  "categorySlug": "erkek-bakim",
+  "categoryName": "Erkek Bakım",
+  "type": "Şampuan",
+  "description": "Barber Club Kepek Karşıtı Şampuan 400 ml. Tıraş, sakal ve yüz bakımı rutininizi tamamlar.",
+  "price": 198.9,
+  "oldPrice": 269.9,
+  "rating": 4.5,
+  "reviewCount": 40,
+  "image": "/images/products/86.webp",
+  "images": [
+   "/images/products/86.webp",
+   "/images/products/86-2.webp",
+   "/images/photos/erkek-bakim-1.webp",
+   "/images/photos/erkek-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Tüm Ciltler",
+  "variants": [
+   {
+    "id": "v-86-1",
+    "label": "400 ml",
+    "hex": "#e8edf1",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-86-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#1f2a37",
+    "priceDelta": 159,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-87",
+  "slug": "noir-co-seyahat-boy-misk-esansi-10-ml",
+  "title": "Noir & Co Seyahat Boy Misk Esansı 10 ml",
+  "brandSlug": "noir-co",
+  "brand": "Noir & Co",
+  "brandName": "Noir & Co",
+  "categorySlug": "parfum",
+  "categoryName": "Parfüm",
+  "type": "Unisex",
+  "description": "Noir & Co Seyahat Boy Misk Esansı 10 ml. Nabız noktalarına sıkın, gün boyu kalıcı bir iz bırakır.",
+  "price": 348.9,
+  "oldPrice": 523.9,
+  "rating": 4.0,
+  "reviewCount": 77,
+  "image": "/images/products/87.webp",
+  "images": [
+   "/images/products/87.webp",
+   "/images/products/87-2.webp",
+   "/images/photos/parfum-1.webp",
+   "/images/photos/parfum-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Karma",
+  "variants": [
+   {
+    "id": "v-87-1",
+    "label": "10 ml",
+    "hex": "#e7dccb",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-87-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#cdb57a",
+    "priceDelta": 279,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-88",
+  "slug": "daily-lab-pamuk-makyaj-temizleme-pedi-80-adet",
+  "title": "Daily Lab Pamuk Makyaj Temizleme Pedi 80 adet",
+  "brandSlug": "watsons-lab",
+  "brand": "Daily Lab",
+  "brandName": "Daily Lab",
+  "categorySlug": "aksesuar",
+  "categoryName": "Aksesuar",
+  "type": "Pamuk",
+  "description": "Daily Lab Pamuk Makyaj Temizleme Pedi 80 adet. Bakım ve makyaj rutininizi kolaylaştırır, temizlemesi pratiktir.",
+  "price": 58.95,
+  "oldPrice": 99.9,
+  "rating": 4.7,
+  "reviewCount": 114,
+  "image": "/images/products/88.webp",
+  "images": [
+   "/images/products/88.webp",
+   "/images/products/88-2.webp",
+   "/images/photos/aksesuar-1.webp",
+   "/images/photos/aksesuar-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Yağlı",
+  "variants": [
+   {
+    "id": "v-88-1",
+    "label": "80 adet",
+    "hex": "#dff0f2",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-88-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#2f8f9e",
+    "priceDelta": 47,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-89",
+  "slug": "evora-bitkisel-bulasik-jeli-750-ml",
+  "title": "Evora Bitkisel Bulaşık Jeli 750 ml",
+  "brandSlug": "evora",
+  "brand": "Evora",
+  "brandName": "Evora",
+  "categorySlug": "ev-yasam",
+  "categoryName": "Ev ve Yaşam",
+  "type": "Temizlik",
+  "description": "Evora Bitkisel Bulaşık Jeli 750 ml. Evinize ferah ve sıcak bir hava katar.",
+  "price": 118.9,
+  "oldPrice": 178.9,
+  "rating": 4.2,
+  "reviewCount": 151,
+  "image": "/images/products/89.webp",
+  "images": [
+   "/images/products/89.webp",
+   "/images/products/89-2.webp",
+   "/images/photos/ev-yasam-1.webp",
+   "/images/photos/ev-yasam-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Kuru",
+  "variants": [
+   {
+    "id": "v-89-1",
+    "label": "750 ml",
+    "hex": "#8cc66a",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-89-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 95,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-90",
+  "slug": "vitalis-cinko-selenyum-60-tablet",
+  "title": "Vitalis Çinko & Selenyum 60 tablet",
+  "brandSlug": "vitalis",
+  "brand": "Vitalis",
+  "brandName": "Vitalis",
+  "categorySlug": "saglikli-yasam",
+  "categoryName": "Sağlıklı Yaşam",
+  "type": "Mineral",
+  "description": "Vitalis Çinko & Selenyum 60 tablet. Dengeli beslenmenize destek olur, önerilen günlük miktarı aşmayın.",
+  "price": 238.9,
+  "oldPrice": 339.9,
+  "rating": 4.9,
+  "reviewCount": 188,
+  "image": "/images/products/90.webp",
+  "images": [
+   "/images/products/90.webp",
+   "/images/products/90-2.webp",
+   "/images/photos/saglikli-yasam-1.webp",
+   "/images/photos/saglikli-yasam-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Hassas",
+  "variants": [
+   {
+    "id": "v-90-1",
+    "label": "60 tablet",
+    "hex": "#6b7785",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-90-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 191,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-91",
+  "slug": "seoul-glow-makyaj-sabitleyici-sprey-100-ml",
+  "title": "Seoul Glow Makyaj Sabitleyici Sprey 100 ml",
+  "brandSlug": "banila-co",
+  "brand": "Seoul Glow",
+  "brandName": "Seoul Glow",
+  "categorySlug": "makyaj",
+  "categoryName": "Makyaj",
+  "type": "Makyaj Bazı",
+  "description": "Seoul Glow Makyaj Sabitleyici Sprey 100 ml. Cildinize uygun tonu günlük makyajınıza kolayca ekleyin.",
+  "price": 428.9,
+  "rating": 4.4,
+  "reviewCount": 225,
+  "image": "/images/products/91.webp",
+  "images": [
+   "/images/products/91.webp",
+   "/images/products/91-2.webp",
+   "/images/photos/makyaj-1.webp",
+   "/images/photos/makyaj-2.webp"
+  ],
+  "badge": "Yeni",
+  "campaignId": "cmp-1",
+  "skinType": "Tüm Ciltler",
+  "variants": [
+   {
+    "id": "v-91-1",
+    "label": "100 ml",
+    "hex": "#f4b9c8",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-91-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 343,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-92",
+  "slug": "botanica-gul-suyu-yuz-tonigi-200-ml",
+  "title": "Botanica Gül Suyu Yüz Toniği 200 ml",
+  "brandSlug": "sinoz",
+  "brand": "Botanica",
+  "brandName": "Botanica",
+  "categorySlug": "cilt-bakim",
+  "categoryName": "Cilt Bakım",
+  "type": "Tonik",
+  "description": "Botanica Gül Suyu Yüz Toniği 200 ml. Temizlenmiş cilde uygulayın, sabah ve akşam kullanabilirsiniz.",
+  "price": 198.9,
+  "oldPrice": 229.9,
+  "rating": 3.9,
+  "reviewCount": 22,
+  "image": "/images/products/92.webp",
+  "images": [
+   "/images/products/92.webp",
+   "/images/products/92-2.webp",
+   "/images/photos/cilt-bakim-1.webp",
+   "/images/photos/cilt-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Karma",
+  "variants": [
+   {
+    "id": "v-92-1",
+    "label": "200 ml",
+    "hex": "#f7d9de",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-92-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#c77b8a",
+    "priceDelta": 159,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-93",
+  "slug": "botanica-bukle-belirginlestirici-krem-150-ml",
+  "title": "Botanica Bukle Belirginleştirici Krem 150 ml",
+  "brandSlug": "sinoz",
+  "brand": "Botanica",
+  "brandName": "Botanica",
+  "categorySlug": "sac-bakim",
+  "categoryName": "Saç Bakım",
+  "type": "Şekillendirici",
+  "description": "Botanica Bukle Belirginleştirici Krem 150 ml. Saç tipinize göre düzenli bakım rutininize ekleyin.",
+  "price": 288.9,
+  "rating": 4.6,
+  "reviewCount": 59,
+  "image": "/images/photos/sac-bakim-2.webp",
+  "images": [
+   "/images/photos/sac-bakim-2.webp",
+   "/images/products/93.webp",
+   "/images/products/93-2.webp",
+   "/images/photos/sac-bakim-1.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Yağlı",
+  "variants": [
+   {
+    "id": "v-93-1",
+    "label": "150 ml",
+    "hex": "#f2a65a",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-93-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#ffffff",
+    "priceDelta": 231,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-94",
+  "slug": "seoul-glow-kolajen-kagit-maske-25-ml",
+  "title": "Seoul Glow Kolajen Kağıt Maske 25 ml",
+  "brandSlug": "banila-co",
+  "brand": "Seoul Glow",
+  "brandName": "Seoul Glow",
+  "categorySlug": "k-beauty",
+  "categoryName": "K-Beauty",
+  "type": "Maske",
+  "description": "Seoul Glow Kolajen Kağıt Maske 25 ml. Kore usulü çok adımlı bakım rutinine uygundur.",
+  "price": 98.95,
+  "oldPrice": 129.9,
+  "rating": 4.1,
+  "reviewCount": 96,
+  "image": "/images/photos/k-beauty-2.webp",
+  "images": [
+   "/images/photos/k-beauty-2.webp",
+   "/images/products/94.webp",
+   "/images/products/94-2.webp",
+   "/images/photos/k-beauty-1.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Kuru",
+  "variants": [
+   {
+    "id": "v-94-1",
+    "label": "25 ml",
+    "hex": "#f6c4d4",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-94-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#c94f7c",
+    "priceDelta": 79,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-95",
+  "slug": "vaseline-saf-vazelin-bakim-jeli-100-ml",
+  "title": "Vaseline Saf Vazelin Bakım Jeli 100 ml",
+  "brandSlug": "vaseline",
+  "brand": "Vaseline",
+  "brandName": "Vaseline",
+  "categorySlug": "kisisel-bakim",
+  "categoryName": "Kişisel Bakım",
+  "type": "Vücut Losyonu",
+  "description": "Vaseline Saf Vazelin Bakım Jeli 100 ml. Tüm ailenin günlük bakımında kullanabileceği pratik bir ürün.",
+  "price": 148.9,
+  "oldPrice": 209.9,
+  "rating": 4.8,
+  "reviewCount": 133,
+  "image": "/images/products/95.webp",
+  "images": [
+   "/images/products/95.webp",
+   "/images/products/95-2.webp",
+   "/images/photos/kisisel-bakim-1.webp",
+   "/images/photos/kisisel-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Hassas",
+  "variants": [
+   {
+    "id": "v-95-1",
+    "label": "100 ml",
+    "hex": "#f1f5fb",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-95-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#2b5fa8",
+    "priceDelta": 119,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-96",
+  "slug": "barber-club-sakal-sekillendirici-balm-60-g",
+  "title": "Barber Club Sakal Şekillendirici Balm 60 g",
+  "brandSlug": "barber-club",
+  "brand": "Barber Club",
+  "brandName": "Barber Club",
+  "categorySlug": "erkek-bakim",
+  "categoryName": "Erkek Bakım",
+  "type": "Sakal Bakımı",
+  "description": "Barber Club Sakal Şekillendirici Balm 60 g. Tıraş, sakal ve yüz bakımı rutininizi tamamlar.",
+  "price": 248.9,
+  "oldPrice": 409.9,
+  "rating": 4.3,
+  "reviewCount": 170,
+  "image": "/images/products/96.webp",
+  "images": [
+   "/images/products/96.webp",
+   "/images/products/96-2.webp",
+   "/images/photos/erkek-bakim-1.webp",
+   "/images/photos/erkek-bakim-2.webp"
+  ],
+  "campaignId": "cmp-2",
+  "skinType": "Tüm Ciltler",
+  "variants": [
+   {
+    "id": "v-96-1",
+    "label": "60 g",
+    "hex": "#7a4a22",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-96-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#17171a",
+    "priceDelta": 199,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-97",
+  "slug": "noir-co-kirmizi-meyve-edp-50-ml",
+  "title": "Noir & Co Kırmızı Meyve EDP 50 ml",
+  "brandSlug": "noir-co",
+  "brand": "Noir & Co",
+  "brandName": "Noir & Co",
+  "categorySlug": "parfum",
+  "categoryName": "Parfüm",
+  "type": "Kadın Parfüm",
+  "description": "Noir & Co Kırmızı Meyve EDP 50 ml. Nabız noktalarına sıkın, gün boyu kalıcı bir iz bırakır.",
+  "price": 1248.9,
+  "rating": 3.8,
+  "reviewCount": 207,
+  "image": "/images/products/97.webp",
+  "images": [
+   "/images/products/97.webp",
+   "/images/products/97-2.webp",
+   "/images/photos/parfum-1.webp",
+   "/images/photos/parfum-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Karma",
+  "variants": [
+   {
+    "id": "v-97-1",
+    "label": "50 ml",
+    "hex": "#d23b55",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-97-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#1d1d1f",
+    "priceDelta": 999,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-98",
+  "slug": "luma-kabuki-pudra-fircasi",
+  "title": "Luma Kabuki Pudra Fırçası",
+  "brandSlug": "luma",
+  "brand": "Luma",
+  "brandName": "Luma",
+  "categorySlug": "aksesuar",
+  "categoryName": "Aksesuar",
+  "type": "Makyaj Fırçası",
+  "description": "Luma Kabuki Pudra Fırçası. Bakım ve makyaj rutininizi kolaylaştırır, temizlemesi pratiktir.",
+  "price": 268.9,
+  "oldPrice": 339.9,
+  "rating": 4.5,
+  "reviewCount": 244,
+  "image": "/images/products/98.webp",
+  "images": [
+   "/images/products/98.webp",
+   "/images/products/98-2.webp",
+   "/images/photos/aksesuar-1.webp",
+   "/images/photos/aksesuar-2.webp"
+  ],
+  "badge": "Yeni",
+  "campaignId": "cmp-1",
+  "skinType": "Yağlı",
+  "variants": [
+   {
+    "id": "v-98-1",
+    "label": "1 adet",
+    "hex": "#17171a",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-98-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#c9a15a",
+    "priceDelta": 215,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-99",
+  "slug": "evora-gul-kokulu-mini-mum-90-g",
+  "title": "Evora Gül Kokulu Mini Mum 90 g",
+  "brandSlug": "evora",
+  "brand": "Evora",
+  "brandName": "Evora",
+  "categorySlug": "ev-yasam",
+  "categoryName": "Ev ve Yaşam",
+  "type": "Mum",
+  "description": "Evora Gül Kokulu Mini Mum 90 g. Evinize ferah ve sıcak bir hava katar.",
+  "price": 178.9,
+  "rating": 4.0,
+  "reviewCount": 41,
+  "image": "/images/products/99.webp",
+  "images": [
+   "/images/products/99.webp",
+   "/images/products/99-2.webp",
+   "/images/photos/ev-yasam-1.webp",
+   "/images/photos/ev-yasam-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Kuru",
+  "variants": [
+   {
+    "id": "v-99-1",
+    "label": "90 g",
+    "hex": "#f2b3c1",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-99-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#c9a15a",
+    "priceDelta": 143,
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "prd-100",
+  "slug": "vitalis-protein-bar-kakao-45-g",
+  "title": "Vitalis Protein Bar Kakao 45 g",
+  "brandSlug": "vitalis",
+  "brand": "Vitalis",
+  "brandName": "Vitalis",
+  "categorySlug": "saglikli-yasam",
+  "categoryName": "Sağlıklı Yaşam",
+  "type": "Atıştırmalık",
+  "description": "Vitalis Protein Bar Kakao 45 g. Dengeli beslenmenize destek olur, önerilen günlük miktarı aşmayın.",
+  "price": 58.95,
+  "oldPrice": 69.9,
+  "rating": 4.7,
+  "reviewCount": 78,
+  "image": "/images/products/100.webp",
+  "images": [
+   "/images/products/100.webp",
+   "/images/products/100-2.webp",
+   "/images/photos/saglikli-yasam-1.webp",
+   "/images/photos/saglikli-yasam-2.webp"
+  ],
+  "campaignId": "cmp-1",
+  "skinType": "Hassas",
+  "variants": [
+   {
+    "id": "v-100-1",
+    "label": "45 g",
+    "hex": "#5a3420",
+    "priceDelta": 0,
+    "stock": 18
+   },
+   {
+    "id": "v-100-2",
+    "label": "2'li Avantaj Paketi",
+    "hex": "#f0b429",
+    "priceDelta": 47,
+    "stock": 9
+   }
+  ]
+ }
+]

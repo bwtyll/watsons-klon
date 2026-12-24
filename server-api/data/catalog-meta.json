@@ -1,0 +1,755 @@
+{
+ "categories": [
+  {
+   "id": "c1",
+   "slug": "makyaj",
+   "name": "Makyaj",
+   "description": "Ruj ve fondöten",
+   "image": "/images/photos/makyaj-1.webp",
+   "types": [
+    "Ruj",
+    "Maskara",
+    "Fondöten",
+    "Far",
+    "Allık",
+    "Kapatıcı",
+    "Oje",
+    "Pudra",
+    "Makyaj Bazı"
+   ]
+  },
+  {
+   "id": "c2",
+   "slug": "cilt-bakim",
+   "name": "Cilt Bakım",
+   "description": "Serum ve nemlendirici",
+   "image": "/images/photos/cilt-bakim-1.webp",
+   "types": [
+    "Temizleyici",
+    "Serum",
+    "Nemlendirici",
+    "Güneş Kremi",
+    "Maske",
+    "Göz Bakımı",
+    "Tonik"
+   ]
+  },
+  {
+   "id": "c3",
+   "slug": "sac-bakim",
+   "name": "Saç Bakım",
+   "description": "Şampuan ve maske",
+   "image": "/images/photos/sac-bakim-1.webp",
+   "types": [
+    "Şampuan",
+    "Saç Kremi",
+    "Saç Maskesi",
+    "Saç Spreyi",
+    "Şekillendirici",
+    "Saç Yağı",
+    "Saç Boyası"
+   ]
+  },
+  {
+   "id": "c5",
+   "slug": "kisisel-bakim",
+   "name": "Kişisel Bakım",
+   "description": "Günlük hijyen",
+   "image": "/images/photos/kisisel-bakim-1.webp",
+   "types": [
+    "El Kremi",
+    "Vücut Losyonu",
+    "Duş Jeli",
+    "Ağız Bakımı",
+    "Deodorant",
+    "Sabun"
+   ]
+  },
+  {
+   "id": "c6",
+   "slug": "erkek-bakim",
+   "name": "Erkek Bakım",
+   "description": "Tıraş ve yüz bakımı",
+   "image": "/images/photos/erkek-bakim-1.webp",
+   "types": [
+    "Tıraş",
+    "Sakal Bakımı",
+    "Şekillendirici",
+    "Temizleyici",
+    "Duş Jeli",
+    "Deodorant",
+    "Nemlendirici",
+    "Şampuan"
+   ]
+  },
+  {
+   "id": "c7",
+   "slug": "parfum",
+   "name": "Parfüm",
+   "description": "Koku ve sprey",
+   "image": "/images/photos/parfum-1.webp",
+   "types": [
+    "Kadın Parfüm",
+    "Erkek Parfüm",
+    "Vücut Spreyi",
+    "Unisex"
+   ]
+  },
+  {
+   "id": "c4",
+   "slug": "k-beauty",
+   "name": "K-Beauty",
+   "description": "Kore cilt bakımı",
+   "image": "/images/photos/k-beauty-1.webp",
+   "types": [
+    "Nemlendirici",
+    "Serum",
+    "Tonik",
+    "Dudak Bakımı",
+    "Maske",
+    "Fondöten",
+    "Temizleyici",
+    "Güneş Kremi"
+   ]
+  },
+  {
+   "id": "c8",
+   "slug": "aksesuar",
+   "name": "Aksesuar",
+   "description": "Fırça ve sünger",
+   "image": "/images/photos/aksesuar-1.webp",
+   "types": [
+    "Makyaj Fırçası",
+    "Sünger",
+    "Saç Fırçası",
+    "Ayna",
+    "Pamuk"
+   ]
+  },
+  {
+   "id": "c9",
+   "slug": "ev-yasam",
+   "name": "Ev ve Yaşam",
+   "description": "Oda kokusu ve mum",
+   "image": "/images/photos/ev-yasam-1.webp",
+   "types": [
+    "Mum",
+    "Oda Kokusu",
+    "Çamaşır",
+    "Temizlik"
+   ]
+  },
+  {
+   "id": "c10",
+   "slug": "saglikli-yasam",
+   "name": "Sağlıklı Yaşam",
+   "description": "Günlük destekler",
+   "image": "/images/photos/saglikli-yasam-1.webp",
+   "types": [
+    "Vitamin",
+    "Mineral",
+    "Balık Yağı",
+    "Kolajen",
+    "Probiyotik",
+    "Bitki Çayı",
+    "Atıştırmalık"
+   ]
+  }
+ ],
+ "brands": [
+  {
+   "id": "b1",
+   "slug": "garnier",
+   "name": "Garnier",
+   "isCampaign": true,
+   "origin": "Fransa"
+  },
+  {
+   "id": "b2",
+   "slug": "bioderma",
+   "name": "Bioderma",
+   "isCampaign": true,
+   "origin": "Fransa"
+  },
+  {
+   "id": "b3",
+   "slug": "vaseline",
+   "name": "Vaseline",
+   "isCampaign": false,
+   "origin": "Birleşik Krallık"
+  },
+  {
+   "id": "b4",
+   "slug": "nyx-pro",
+   "name": "NYX Lab",
+   "isCampaign": true,
+   "origin": "ABD"
+  },
+  {
+   "id": "b5",
+   "slug": "banila-co",
+   "name": "Seoul Glow",
+   "isCampaign": true,
+   "origin": "Güney Kore"
+  },
+  {
+   "id": "b6",
+   "slug": "mia-klinika",
+   "name": "DermaCare",
+   "isCampaign": false,
+   "origin": "Türkiye"
+  },
+  {
+   "id": "b7",
+   "slug": "sinoz",
+   "name": "Botanica",
+   "isCampaign": false,
+   "origin": "Türkiye"
+  },
+  {
+   "id": "b8",
+   "slug": "watsons-lab",
+   "name": "Daily Lab",
+   "isCampaign": true,
+   "origin": "Özel Seri"
+  },
+  {
+   "id": "b9",
+   "slug": "luma",
+   "name": "Luma",
+   "isCampaign": true,
+   "origin": "Türkiye"
+  },
+  {
+   "id": "b10",
+   "slug": "noir-co",
+   "name": "Noir & Co",
+   "isCampaign": true,
+   "origin": "Fransa"
+  },
+  {
+   "id": "b11",
+   "slug": "barber-club",
+   "name": "Barber Club",
+   "isCampaign": true,
+   "origin": "Türkiye"
+  },
+  {
+   "id": "b12",
+   "slug": "evora",
+   "name": "Evora",
+   "isCampaign": true,
+   "origin": "Türkiye"
+  },
+  {
+   "id": "b13",
+   "slug": "vitalis",
+   "name": "Vitalis",
+   "isCampaign": true,
+   "origin": "Almanya"
+  }
+ ],
+ "campaigns": [
+  {
+   "id": "cmp-1",
+   "title": "Sepette %10 İndirim",
+   "subtitle": "WATSONS10 koduyla sepette",
+   "discountPercent": 10,
+   "bannerImage": "/images/products/32.webp"
+  },
+  {
+   "id": "cmp-2",
+   "title": "Bakım Ürünlerinde Ekstra %15",
+   "subtitle": "BAKIM15 koduyla sepette",
+   "discountPercent": 15,
+   "bannerImage": "/images/products/12.webp"
+  }
+ ],
+ "banners": [
+  {
+   "id": "bn-1",
+   "placement": "tile",
+   "title": "Yılbaşı Setleri",
+   "subtitle": "",
+   "images": [
+    "/images/products/9.webp"
+   ],
+   "theme": "red",
+   "targetUrl": "/campaigns",
+   "cta": "Alışverişe Başla"
+  },
+  {
+   "id": "bn-2",
+   "placement": "tile",
+   "title": "K-Beauty",
+   "subtitle": "",
+   "images": [
+    "/images/products/4.webp"
+   ],
+   "theme": "pink",
+   "targetUrl": "/category/k-beauty",
+   "cta": "Alışverişe Başla"
+  },
+  {
+   "id": "bn-3",
+   "placement": "tile",
+   "title": "Yeniler",
+   "subtitle": "",
+   "images": [
+    "/images/products/22.webp"
+   ],
+   "theme": "teal",
+   "targetUrl": "/search",
+   "cta": "Alışverişe Başla"
+  },
+  {
+   "id": "bn-4",
+   "placement": "tile",
+   "title": "Parfüm",
+   "subtitle": "",
+   "images": [
+    "/images/products/27.webp"
+   ],
+   "theme": "purple",
+   "targetUrl": "/category/parfum",
+   "cta": "Alışverişe Başla"
+  },
+  {
+   "id": "bn-5",
+   "placement": "tile",
+   "title": "Ayın Ürünleri",
+   "subtitle": "",
+   "images": [
+    "/images/products/31.webp"
+   ],
+   "theme": "orange",
+   "targetUrl": "/search?sort=rating",
+   "cta": "Alışverişe Başla"
+  },
+  {
+   "id": "bn-6",
+   "placement": "promo",
+   "title": "Şampuan ve saç bakım ürünlerinde",
+   "subtitle": "Şaşırtan fiyatlar",
+   "images": [
+    "/images/products/3.webp",
+    "/images/products/23.webp"
+   ],
+   "theme": "red",
+   "targetUrl": "/category/sac-bakim",
+   "cta": "Alışverişe Başla",
+   "productIds": [
+    "prd-3",
+    "prd-23"
+   ]
+  },
+  {
+   "id": "bn-7",
+   "placement": "promo",
+   "title": "Makyaj ürünlerinde",
+   "subtitle": "Şaşırtan fiyatlar",
+   "images": [
+    "/images/products/11.webp",
+    "/images/products/21.webp"
+   ],
+   "theme": "red",
+   "targetUrl": "/category/makyaj",
+   "cta": "Alışverişe Başla",
+   "productIds": [
+    "prd-11",
+    "prd-21"
+   ]
+  },
+  {
+   "id": "bn-8",
+   "placement": "hero",
+   "title": "Yılbaşı Hediyeleri",
+   "subtitle": "Sevdiklerinize en güzel bakım setleri",
+   "images": [
+    "/images/products/7.webp",
+    "/images/products/9.webp",
+    "/images/products/1.webp"
+   ],
+   "theme": "red",
+   "targetUrl": "/campaigns",
+   "cta": "Alışverişe Başla",
+   "background": "/images/photos/afis-1.webp"
+  },
+  {
+   "id": "bn-9",
+   "placement": "hero",
+   "title": "Kore Güzelliği",
+   "subtitle": "Cam cilt görünümü için K-Beauty favorileri",
+   "images": [
+    "/images/products/14.webp",
+    "/images/products/4.webp",
+    "/images/products/64.webp"
+   ],
+   "theme": "pink",
+   "targetUrl": "/category/k-beauty",
+   "cta": "Alışverişe Başla",
+   "background": "/images/photos/afis-2.webp"
+  },
+  {
+   "id": "bn-10",
+   "placement": "hero",
+   "title": "Makyaj Sahnesi",
+   "subtitle": "Ruj, maskara ve paletlerde yeni sezon",
+   "images": [
+    "/images/products/1.webp",
+    "/images/products/31.webp",
+    "/images/products/11.webp"
+   ],
+   "theme": "purple",
+   "targetUrl": "/category/makyaj",
+   "cta": "Alışverişe Başla",
+   "background": "/images/photos/afis-3.webp"
+  },
+  {
+   "id": "bn-11",
+   "placement": "hero",
+   "title": "Aralık Fırsatları",
+   "subtitle": "Seçili ürünlerde %40'a varan indirim",
+   "images": [
+    "/images/products/23.webp",
+    "/images/products/12.webp",
+    "/images/products/32.webp"
+   ],
+   "theme": "orange",
+   "targetUrl": "/search?onSale=1",
+   "cta": "Alışverişe Başla"
+  },
+  {
+   "id": "bn-12",
+   "placement": "hero",
+   "title": "Cildinize İyi Gelen",
+   "subtitle": "Serum ve nemlendiricilerle günlük bakım",
+   "images": [
+    "/images/products/22.webp",
+    "/images/products/42.webp",
+    "/images/products/32.webp"
+   ],
+   "theme": "teal",
+   "targetUrl": "/category/cilt-bakim",
+   "cta": "Alışverişe Başla"
+  },
+  {
+   "id": "bn-13",
+   "placement": "hero",
+   "title": "Parfüm Dünyası",
+   "subtitle": "Size en çok yakışan kokuyu bulun",
+   "images": [
+    "/images/products/17.webp",
+    "/images/products/27.webp",
+    "/images/products/7.webp"
+   ],
+   "theme": "navy",
+   "targetUrl": "/category/parfum",
+   "cta": "Alışverişe Başla"
+  },
+  {
+   "id": "bn-14",
+   "placement": "hero",
+   "title": "Evinizi Ferahlatın",
+   "subtitle": "Mumlar ve oda kokuları",
+   "images": [
+    "/images/products/9.webp",
+    "/images/products/29.webp",
+    "/images/products/19.webp"
+   ],
+   "theme": "green",
+   "targetUrl": "/category/ev-yasam",
+   "cta": "Alışverişe Başla"
+  },
+  {
+   "id": "bn-15",
+   "placement": "card",
+   "title": "Seoul Glow",
+   "subtitle": "Kore bakımı",
+   "images": [
+    "/images/products/14.webp"
+   ],
+   "theme": "red",
+   "targetUrl": "/brand/banila-co",
+   "cta": "Alışverişe Başla",
+   "productIds": [
+    "prd-4",
+    "prd-14",
+    "prd-24"
+   ]
+  },
+  {
+   "id": "bn-16",
+   "placement": "card",
+   "title": "DermaCare",
+   "subtitle": "Serum serisi",
+   "images": [
+    "/images/products/22.webp"
+   ],
+   "theme": "red",
+   "targetUrl": "/brand/mia-klinika",
+   "cta": "Alışverişe Başla",
+   "productIds": [
+    "prd-22",
+    "prd-32",
+    "prd-52"
+   ]
+  },
+  {
+   "id": "bn-17",
+   "placement": "card",
+   "title": "Botanica",
+   "subtitle": "Bitkisel bakım",
+   "images": [
+    "/images/products/62.webp"
+   ],
+   "theme": "red",
+   "targetUrl": "/brand/sinoz",
+   "cta": "Alışverişe Başla",
+   "productIds": [
+    "prd-23",
+    "prd-62",
+    "prd-68"
+   ]
+  },
+  {
+   "id": "bn-18",
+   "placement": "card",
+   "title": "Noir & Co",
+   "subtitle": "Yeni kokular",
+   "images": [
+    "/images/products/37.webp"
+   ],
+   "theme": "red",
+   "targetUrl": "/brand/noir-co",
+   "cta": "Alışverişe Başla",
+   "productIds": [
+    "prd-7",
+    "prd-17",
+    "prd-27"
+   ]
+  },
+  {
+   "id": "bn-19",
+   "placement": "wide",
+   "title": "Barber Club",
+   "subtitle": "Erkek bakımında güçlü seri",
+   "images": [
+    "/images/products/16.webp",
+    "/images/products/36.webp"
+   ],
+   "theme": "red",
+   "targetUrl": "/brand/barber-club",
+   "cta": "Alışverişe Başla",
+   "productIds": [
+    "prd-6",
+    "prd-16",
+    "prd-26"
+   ]
+  },
+  {
+   "id": "bn-20",
+   "placement": "wide",
+   "title": "Luma",
+   "subtitle": "Renkli makyaj favorileri",
+   "images": [
+    "/images/products/1.webp",
+    "/images/products/11.webp"
+   ],
+   "theme": "red",
+   "targetUrl": "/brand/luma",
+   "cta": "Alışverişe Başla",
+   "productIds": [
+    "prd-1",
+    "prd-8",
+    "prd-11"
+   ]
+  },
+  {
+   "id": "bn-21",
+   "placement": "wide",
+   "title": "Vitalis",
+   "subtitle": "Günlük destekler",
+   "images": [
+    "/images/products/10.webp",
+    "/images/products/50.webp"
+   ],
+   "theme": "red",
+   "targetUrl": "/brand/vitalis",
+   "cta": "Alışverişe Başla",
+   "productIds": [
+    "prd-10",
+    "prd-20",
+    "prd-30"
+   ]
+  },
+  {
+   "id": "bn-22",
+   "placement": "wide",
+   "title": "Evora",
+   "subtitle": "Mum ve oda kokuları",
+   "images": [
+    "/images/products/9.webp",
+    "/images/products/29.webp"
+   ],
+   "theme": "red",
+   "targetUrl": "/brand/evora",
+   "cta": "Alışverişe Başla",
+   "productIds": [
+    "prd-9",
+    "prd-19",
+    "prd-29"
+   ]
+  },
+  {
+   "id": "bn-23",
+   "placement": "strip",
+   "title": "Renginizi bulun",
+   "subtitle": "Ruj, maskara ve far paletleri",
+   "images": [
+    "/images/products/1.webp",
+    "/images/products/11.webp",
+    "/images/products/21.webp",
+    "/images/products/31.webp"
+   ],
+   "theme": "purple",
+   "targetUrl": "/category/makyaj",
+   "cta": "Alışverişe Başla"
+  },
+  {
+   "id": "bn-24",
+   "placement": "strip",
+   "title": "Cildinize iyi gelen bakım",
+   "subtitle": "Serum, krem ve güneş koruma",
+   "images": [
+    "/images/products/2.webp",
+    "/images/products/12.webp",
+    "/images/products/22.webp",
+    "/images/products/32.webp"
+   ],
+   "theme": "teal",
+   "targetUrl": "/category/cilt-bakim",
+   "cta": "Alışverişe Başla"
+  },
+  {
+   "id": "bn-25",
+   "placement": "strip",
+   "title": "Saçınıza bakım zamanı",
+   "subtitle": "Şampuan, maske ve yağlar",
+   "images": [
+    "/images/products/3.webp",
+    "/images/products/13.webp",
+    "/images/products/23.webp",
+    "/images/products/33.webp"
+   ],
+   "theme": "orange",
+   "targetUrl": "/category/sac-bakim",
+   "cta": "Alışverişe Başla"
+  },
+  {
+   "id": "bn-26",
+   "placement": "strip",
+   "title": "Her güne tazelik",
+   "subtitle": "Duş, el ve ağız bakımı",
+   "images": [
+    "/images/products/5.webp",
+    "/images/products/15.webp",
+    "/images/products/25.webp",
+    "/images/products/35.webp"
+   ],
+   "theme": "green",
+   "targetUrl": "/category/kisisel-bakim",
+   "cta": "Alışverişe Başla"
+  },
+  {
+   "id": "bn-27",
+   "placement": "strip",
+   "title": "Erkek bakımında güçlü seri",
+   "subtitle": "Tıraş, sakal ve yüz bakımı",
+   "images": [
+    "/images/products/6.webp",
+    "/images/products/16.webp",
+    "/images/products/26.webp",
+    "/images/products/36.webp"
+   ],
+   "theme": "navy",
+   "targetUrl": "/category/erkek-bakim",
+   "cta": "Alışverişe Başla"
+  },
+  {
+   "id": "bn-28",
+   "placement": "strip",
+   "title": "Size yakışan koku",
+   "subtitle": "Kadın, erkek ve unisex",
+   "images": [
+    "/images/products/7.webp",
+    "/images/products/17.webp",
+    "/images/products/27.webp",
+    "/images/products/37.webp"
+   ],
+   "theme": "purple",
+   "targetUrl": "/category/parfum",
+   "cta": "Alışverişe Başla"
+  },
+  {
+   "id": "bn-29",
+   "placement": "strip",
+   "title": "Kore güzelliği burada",
+   "subtitle": "Serum, tonik ve kağıt maske",
+   "images": [
+    "/images/products/4.webp",
+    "/images/products/14.webp",
+    "/images/products/24.webp",
+    "/images/products/34.webp"
+   ],
+   "theme": "pink",
+   "targetUrl": "/category/k-beauty",
+   "cta": "Alışverişe Başla"
+  },
+  {
+   "id": "bn-30",
+   "placement": "strip",
+   "title": "Bakımın yardımcıları",
+   "subtitle": "Fırça, sünger ve ayna",
+   "images": [
+    "/images/products/8.webp",
+    "/images/products/18.webp",
+    "/images/products/28.webp",
+    "/images/products/38.webp"
+   ],
+   "theme": "pink",
+   "targetUrl": "/category/aksesuar",
+   "cta": "Alışverişe Başla"
+  },
+  {
+   "id": "bn-31",
+   "placement": "strip",
+   "title": "Evinizi ferahlatın",
+   "subtitle": "Mum, oda kokusu ve temizlik",
+   "images": [
+    "/images/products/9.webp",
+    "/images/products/19.webp",
+    "/images/products/29.webp",
+    "/images/products/39.webp"
+   ],
+   "theme": "green",
+   "targetUrl": "/category/ev-yasam",
+   "cta": "Alışverişe Başla"
+  },
+  {
+   "id": "bn-32",
+   "placement": "strip",
+   "title": "Kendinize iyi bakın",
+   "subtitle": "Vitamin, mineral ve bitki çayı",
+   "images": [
+    "/images/products/10.webp",
+    "/images/products/20.webp",
+    "/images/products/30.webp",
+    "/images/products/40.webp"
+   ],
+   "theme": "orange",
+   "targetUrl": "/category/saglikli-yasam",
+   "cta": "Alışverişe Başla"
+  }
+ ]
+}
