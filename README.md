@@ -3,7 +3,7 @@
 Web Programlama dersi dönem projesi. Watsons Türkiye sitesinin ön yüzünü örnek alan, yalnız eğitim amaçlı bir çalışmadır. Watsons ile bağlantısı yoktur. Ürünler, metinler ve görseller örnektir; ödeme ve kargo gerçek değildir.
 
 - **Hedef site:** Watsons Türkiye
-- **Seçim gerekçesi:** _(Ödevin sahibi yazacak.)_
+- **Seçim gerekçesi:** Ödevin gereksinimler listesindeki maddeleri karşıladığı için watsons sitesi seçilmiştir.
 
 ## Kurulum
 
